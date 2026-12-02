@@ -1,146 +1,55 @@
 <!DOCTYPE html>
-<html lang="en" data-appearance="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Samar Agshikar — Grade 8 student at Adani International School, Ahmedabad. Developer and young technology entrepreneur building THE 1, KerniqOS, and Aarambh Gaze." />
-  <meta name="theme-color" content="#060913" />
-  <title>Samar Agshikar — Software, AI &amp; Systems</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samar Agshikar — Student, software developer, and builder in Ahmedabad, India. Creator of THE 1, KerniqOS, and Aarambh Gaze." />
+  <meta name="theme-color" content="#faf9f6" />
+  <title>Samar Agshikar</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
   <style>
     /* ==========================================================================
-       1. DESIGN TOKENS — APPLE LIQUID GLASS & MIDNIGHT COLOUR SYSTEM
+       1. DESIGN TOKENS — WARM PAPER (LIGHT) & GRAPHITE (DARK)
        ========================================================================== */
     :root,
-    [data-appearance="dark"] {
-      --bg-base: #050811;
-      --bg-elevated: #0a101f;
-      --bg-solid-card: rgba(11, 16, 30, 0.84);
-
-      /* Brand & Accent Spectrum */
-      --arctic: #7dd3fc;
-      --electric: #3b82f6;
-      --cyan: #22d3ee;
-      --lavender: #a5b4fc;
-      --violet: #818cf8;
-
-      --accent: #60a5fa;
-      --accent-strong: #3b82f6;
-      --accent-rgb: 96, 165, 250;
-      --cyan-rgb: 34, 211, 238;
-      --lavender-rgb: 165, 180, 252;
-
-      /* Typography Colors */
-      --text-primary: #f5f7fb;
-      --text-secondary: #9aa7bd;
-      --text-tertiary: #64748b;
-
-      /* Liquid Glass Material */
-      --glass-bg: linear-gradient(
-        152deg,
-        rgba(255, 255, 255, 0.085) 0%,
-        rgba(255, 255, 255, 0.032) 48%,
-        rgba(125, 211, 252, 0.038) 100%
-      );
-      --glass-bg-hover: linear-gradient(
-        152deg,
-        rgba(255, 255, 255, 0.125) 0%,
-        rgba(255, 255, 255, 0.048) 52%,
-        rgba(125, 211, 252, 0.065) 100%
-      );
-      --glass-nav-bg: rgba(9, 14, 27, 0.66);
-      --glass-border: rgba(255, 255, 255, 0.12);
-      --glass-border-strong: rgba(255, 255, 255, 0.22);
-      --glass-highlight: rgba(255, 255, 255, 0.24);
-      --glass-shadow: 0 24px 60px rgba(2, 6, 18, 0.52), 0 2px 10px rgba(2, 6, 18, 0.32);
-
-      /* Buttons */
-      --btn-primary-bg: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
-      --btn-primary-text: #060913;
-
-      /* Surface Controls */
-      --control-bg: rgba(255, 255, 255, 0.055);
-      --control-bg-hover: rgba(255, 255, 255, 0.11);
-      --divider: rgba(255, 255, 255, 0.085);
-      --sim-bg: rgba(4, 7, 16, 0.82);
-
-      /* Ambient Orbs */
-      --orb-1: rgba(59, 130, 246, 0.22);
-      --orb-2: rgba(34, 211, 238, 0.16);
-      --orb-3: rgba(129, 140, 248, 0.17);
-
-      /* Typography Stacks */
-      --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
-      --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
-      --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-
-      /* Motion Curves */
-      --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
-      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-
-      /* Radii */
-      --radius-sm: 12px;
-      --radius-md: 20px;
-      --radius-lg: 28px;
-      --radius-pill: 999px;
+    [data-theme="light"] {
+      --bg: #faf9f6;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f3f1ec;
+      --ink: #161614;
+      --ink-secondary: #57564f;
+      --ink-muted: #848279;
+      --border: #e6e4dd;
+      --border-strong: #cfccc2;
+      --accent: #1d4ed8;
+      --accent-soft: #eff4ff;
+      --tag-bg: #f1efe9;
+      --shadow-card: 0 1px 2px rgba(22, 22, 20, 0.04), 0 8px 24px rgba(22, 22, 20, 0.04);
+      --nav-bg: rgba(250, 249, 246, 0.86);
     }
 
-    [data-appearance="light"] {
-      --bg-base: #f2f5fb;
-      --bg-elevated: #e8eef8;
-      --bg-solid-card: rgba(255, 255, 255, 0.88);
-
-      --arctic: #0284c7;
-      --electric: #2563eb;
-      --cyan: #0891b2;
-      --lavender: #4f46e5;
-      --violet: #6366f1;
-
-      --accent: #2563eb;
-      --accent-strong: #1d4ed8;
-      --accent-rgb: 37, 99, 235;
-      --cyan-rgb: 8, 145, 178;
-      --lavender-rgb: 99, 102, 241;
-
-      --text-primary: #0b1220;
-      --text-secondary: #475569;
-      --text-tertiary: #64748b;
-
-      --glass-bg: linear-gradient(
-        152deg,
-        rgba(255, 255, 255, 0.78) 0%,
-        rgba(255, 255, 255, 0.52) 55%,
-        rgba(219, 234, 254, 0.45) 100%
-      );
-      --glass-bg-hover: linear-gradient(
-        152deg,
-        rgba(255, 255, 255, 0.92) 0%,
-        rgba(255, 255, 255, 0.68) 55%,
-        rgba(219, 234, 254, 0.6) 100%
-      );
-      --glass-nav-bg: rgba(248, 250, 255, 0.74);
-      --glass-border: rgba(15, 23, 42, 0.1);
-      --glass-border-strong: rgba(37, 99, 235, 0.28);
-      --glass-highlight: rgba(255, 255, 255, 0.95);
-      --glass-shadow: 0 20px 50px rgba(15, 23, 42, 0.08), 0 2px 8px rgba(15, 23, 42, 0.04);
-
-      --btn-primary-bg: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
-      --btn-primary-text: #f8fafc;
-
-      --control-bg: rgba(15, 23, 42, 0.05);
-      --control-bg-hover: rgba(15, 23, 42, 0.09);
-      --divider: rgba(15, 23, 42, 0.09);
-      --sim-bg: rgba(9, 14, 27, 0.94);
-
-      --orb-1: rgba(59, 130, 246, 0.16);
-      --orb-2: rgba(14, 165, 233, 0.14);
-      --orb-3: rgba(129, 140, 248, 0.15);
+    [data-theme="dark"] {
+      --bg: #111214;
+      --bg-surface: #181a1d;
+      --bg-subtle: #1e2024;
+      --ink: #f2f1ed;
+      --ink-secondary: #a4a5ab;
+      --ink-muted: #71737a;
+      --border: #26282d;
+      --border-strong: #393c44;
+      --accent: #60a5fa;
+      --accent-soft: rgba(96, 165, 250, 0.12);
+      --tag-bg: #202227;
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 28px rgba(0, 0, 0, 0.22);
+      --nav-bg: rgba(17, 18, 20, 0.86);
     }
 
     /* ==========================================================================
-       2. RESET & BASE CANVAS
+       2. BASE & TYPOGRAPHY
        ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -152,886 +61,448 @@
       scroll-behavior: smooth;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      text-rendering: optimizeLegibility;
     }
 
     body {
-      font-family: var(--font-text);
-      background-color: var(--bg-base);
-      color: var(--text-primary);
-      line-height: 1.6;
-      min-height: 100vh;
-      overflow-x: hidden;
-      transition: background-color 0.45s var(--ease-apple), color 0.35s var(--ease-apple);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.65;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
     ::selection {
-      background: rgba(var(--accent-rgb), 0.28);
-      color: var(--text-primary);
-    }
-
-    button, input, select {
-      font-family: inherit;
-    }
-
-    button {
-      cursor: pointer;
+      background: var(--accent-soft);
+      color: var(--ink);
     }
 
     a {
       color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
     }
 
     :focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 3px;
+      border-radius: 4px;
     }
 
     .skip-link {
       position: fixed;
-      top: -100px;
+      top: -80px;
       left: 16px;
-      z-index: 2000;
-      padding: 10px 18px;
-      border-radius: var(--radius-pill);
-      background: var(--accent-strong);
-      color: #ffffff;
+      z-index: 1000;
+      padding: 8px 14px;
+      background: var(--ink);
+      color: var(--bg);
       font-size: 0.875rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: top 0.2s ease;
+      font-weight: 500;
+      border-radius: 6px;
     }
     .skip-link:focus {
       top: 16px;
     }
 
-    /* Scroll Progress Hairline */
-    #scroll-progress {
-      position: fixed;
+    .container {
+      width: min(980px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    }
+
+    .serif {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+    }
+
+    /* ==========================================================================
+       3. NAVIGATION
+       ========================================================================== */
+    .site-header {
+      position: sticky;
       top: 0;
-      left: 0;
-      height: 2px;
-      width: 0%;
-      background: linear-gradient(90deg, var(--arctic), var(--electric), var(--lavender));
-      box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.6);
-      z-index: 1500;
-      pointer-events: none;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
 
-    /* Ambient Atmospheric Field */
-    .ambient-field {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      overflow: hidden;
-      pointer-events: none;
-      background:
-        radial-gradient(ellipse 70% 55% at 15% 10%, rgba(var(--accent-rgb), 0.14), transparent 65%),
-        radial-gradient(ellipse 60% 50% at 88% 22%, rgba(var(--cyan-rgb), 0.1), transparent 60%),
-        radial-gradient(ellipse 65% 55% at 50% 95%, rgba(var(--lavender-rgb), 0.11), transparent 65%);
-    }
-
-    .ambient-orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(110px);
-      will-change: transform;
-      animation: driftOrb 24s ease-in-out infinite alternate;
-    }
-    .ambient-orb.orb-1 {
-      width: 540px;
-      height: 540px;
-      top: -180px;
-      left: -120px;
-      background: radial-gradient(circle, var(--orb-1), transparent 72%);
-    }
-    .ambient-orb.orb-2 {
-      width: 580px;
-      height: 580px;
-      top: 28%;
-      right: -200px;
-      background: radial-gradient(circle, var(--orb-2), transparent 72%);
-      animation-delay: -9s;
-    }
-    .ambient-orb.orb-3 {
-      width: 520px;
-      height: 520px;
-      bottom: -200px;
-      left: 28%;
-      background: radial-gradient(circle, var(--orb-3), transparent 72%);
-      animation-delay: -16s;
-    }
-
-    /* Subtle Spatial Grid Texture */
-    .ambient-grid {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      pointer-events: none;
-      background-image:
-        linear-gradient(rgba(148, 163, 184, 0.032) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(148, 163, 184, 0.032) 1px, transparent 1px);
-      background-size: 72px 72px;
-      mask-image: radial-gradient(ellipse 85% 70% at 50% 25%, black 20%, transparent 80%);
-      -webkit-mask-image: radial-gradient(ellipse 85% 70% at 50% 25%, black 20%, transparent 80%);
-    }
-
-    @keyframes driftOrb {
-      0% { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(42px, -32px, 0) scale(1.07); }
-    }
-
-    /* ==========================================================================
-       3. LIQUID GLASS PRIMITIVES
-       ========================================================================== */
-    .glass {
-      position: relative;
-      background: var(--glass-bg);
-      backdrop-filter: blur(28px) saturate(165%);
-      -webkit-backdrop-filter: blur(28px) saturate(165%);
-      border: 1px solid var(--glass-border);
-      box-shadow:
-        var(--glass-shadow),
-        inset 0 1px 0 var(--glass-highlight),
-        inset 0 -1px 0 rgba(255, 255, 255, 0.03);
-    }
-
-    .glass-interactive {
-      overflow: hidden;
-      transition:
-        transform 0.45s var(--ease-apple),
-        border-color 0.35s var(--ease-apple),
-        background 0.35s var(--ease-apple),
-        box-shadow 0.45s var(--ease-apple);
-    }
-
-    .glass-interactive::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      background: radial-gradient(
-        420px circle at var(--mx, 50%) var(--my, 0%),
-        rgba(255, 255, 255, 0.11),
-        transparent 62%
-      );
-      opacity: 0;
-      transition: opacity 0.35s var(--ease-apple);
-      pointer-events: none;
-    }
-
-    .glass-interactive:hover {
-      transform: translateY(-4px);
-      background: var(--glass-bg-hover);
-      border-color: var(--glass-border-strong);
-      box-shadow:
-        0 30px 70px rgba(2, 6, 18, 0.56),
-        inset 0 1px 0 rgba(255, 255, 255, 0.32);
-    }
-
-    [data-appearance="light"] .glass-interactive:hover {
-      box-shadow:
-        0 24px 55px rgba(15, 23, 42, 0.11),
-        inset 0 1px 0 rgba(255, 255, 255, 0.98);
-    }
-
-    .glass-interactive:hover::before {
-      opacity: 1;
-    }
-
-    /* Scroll Reveals */
-    .reveal {
-      opacity: 0;
-      transform: translateY(28px);
-      transition:
-        opacity 0.85s var(--ease-apple),
-        transform 0.85s var(--ease-apple);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .reveal-delay-1 { transition-delay: 0.08s; }
-    .reveal-delay-2 { transition-delay: 0.16s; }
-    .reveal-delay-3 { transition-delay: 0.24s; }
-
-    /* ==========================================================================
-       4. FLOATING LIQUID GLASS NAVIGATION
-       ========================================================================== */
-    .nav-shell {
-      position: fixed;
-      top: 16px;
-      left: 0;
-      right: 0;
-      z-index: 500;
-      display: flex;
-      justify-content: center;
-      padding: 0 16px;
-      pointer-events: none;
-    }
-
-    #navbar {
-      pointer-events: auto;
-      width: min(1160px, 100%);
-      padding: 9px 12px 9px 20px;
-      border-radius: var(--radius-pill);
-      background: var(--glass-nav-bg);
-      backdrop-filter: blur(32px) saturate(180%);
-      -webkit-backdrop-filter: blur(32px) saturate(180%);
-      border: 1px solid var(--glass-border);
-      box-shadow:
-        0 18px 46px rgba(2, 6, 18, 0.38),
-        inset 0 1px 0 var(--glass-highlight);
+    .nav-inner {
+      height: 64px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      transition: background 0.35s ease, box-shadow 0.35s ease;
+      gap: 24px;
     }
 
     .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      font-family: var(--font-display);
       font-weight: 600;
-      font-size: 0.98rem;
+      font-size: 0.95rem;
       letter-spacing: -0.02em;
-      color: var(--text-primary);
       white-space: nowrap;
-    }
-
-    .brand-mark {
-      width: 24px;
-      height: 24px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--arctic), var(--electric) 55%, var(--violet));
-      display: grid;
-      place-items: center;
-      color: #ffffff;
-      font-size: 0.72rem;
-      font-weight: 700;
-      box-shadow: 0 4px 14px rgba(var(--accent-rgb), 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.5);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 2px;
+      gap: 24px;
     }
 
     .nav-links a {
-      position: relative;
-      padding: 7px 13px;
-      border-radius: var(--radius-pill);
-      font-size: 0.84rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      text-decoration: none;
-      transition: color 0.25s ease, background 0.25s ease;
-      white-space: nowrap;
+      font-size: 0.875rem;
+      color: var(--ink-secondary);
+      transition: color 0.18s ease;
     }
 
-    .nav-links a:hover {
-      color: var(--text-primary);
-      background: var(--control-bg);
-    }
-
+    .nav-links a:hover,
     .nav-links a.active {
-      color: var(--text-primary);
-      background: rgba(var(--accent-rgb), 0.16);
-      box-shadow: inset 0 0 0 1px rgba(var(--accent-rgb), 0.28);
+      color: var(--ink);
     }
 
-    .nav-actions {
+    .nav-controls {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
     }
 
-    .icon-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
+    .theme-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      display: grid;
+      place-items: center;
+      color: var(--ink-secondary);
+      transition: border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .menu-btn {
+      display: none;
       height: 34px;
       padding: 0 12px;
-      border-radius: var(--radius-pill);
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
-      color: var(--text-secondary);
-      font-size: 0.76rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      font-size: 0.84rem;
       font-weight: 500;
-      transition: all 0.22s ease;
+      color: var(--ink);
     }
 
-    .icon-pill:hover {
-      color: var(--text-primary);
-      background: var(--control-bg-hover);
-      border-color: var(--glass-border-strong);
-    }
-
-    .icon-pill.mono {
-      font-family: var(--font-mono);
-    }
-
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      height: 34px;
-      padding: 0 16px;
-      border-radius: var(--radius-pill);
-      background: var(--btn-primary-bg);
-      color: var(--btn-primary-text);
-      font-size: 0.82rem;
-      font-weight: 600;
-      text-decoration: none;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
-      transition: transform 0.25s var(--ease-apple), opacity 0.25s ease;
-      white-space: nowrap;
-    }
-
-    .nav-cta:hover {
-      transform: translateY(-1px);
-      opacity: 0.94;
-    }
-
-    .mobile-menu-btn {
+    .mobile-nav {
       display: none;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      padding: 12px 20px 18px;
     }
 
-    .mobile-drawer {
-      position: fixed;
-      top: 76px;
-      left: 16px;
-      right: 16px;
-      z-index: 490;
-      padding: 14px;
-      border-radius: 24px;
-      background: var(--glass-nav-bg);
-      backdrop-filter: blur(36px) saturate(180%);
-      -webkit-backdrop-filter: blur(36px) saturate(180%);
-      border: 1px solid var(--glass-border);
-      box-shadow: 0 28px 60px rgba(2, 6, 18, 0.55);
+    .mobile-nav.open {
       display: flex;
       flex-direction: column;
       gap: 4px;
-      opacity: 0;
-      transform: translateY(-12px) scale(0.98);
-      pointer-events: none;
-      transition: opacity 0.3s var(--ease-apple), transform 0.3s var(--ease-apple);
     }
 
-    .mobile-drawer.open {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-      pointer-events: auto;
-    }
-
-    .mobile-drawer a {
-      padding: 12px 16px;
-      border-radius: 14px;
-      text-decoration: none;
+    .mobile-nav a {
+      padding: 10px 4px;
       font-size: 0.95rem;
-      font-weight: 500;
-      color: var(--text-primary);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: background 0.2s ease;
+      color: var(--ink-secondary);
+      border-bottom: 1px solid var(--border);
     }
 
-    .mobile-drawer a span {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-tertiary);
-    }
-
-    .mobile-drawer a:hover {
-      background: rgba(var(--accent-rgb), 0.14);
+    .mobile-nav a:last-child {
+      border-bottom: none;
     }
 
     /* ==========================================================================
-       5. LAYOUT & EDITORIAL TYPOGRAPHY
+       4. HERO
        ========================================================================== */
-    main {
-      position: relative;
-      z-index: 10;
+    .hero {
+      padding: 88px 0 64px;
     }
 
-    .container {
-      width: min(1160px, calc(100% - 40px));
-      margin: 0 auto;
-    }
-
-    section.section {
-      padding: 112px 0;
-      scroll-margin-top: 84px;
-    }
-
-    .section-divider {
-      height: 1px;
-      width: 100%;
-      background: linear-gradient(90deg, transparent, var(--divider) 20%, var(--divider) 80%, transparent);
-    }
-
-    .section-head {
-      max-width: 720px;
-      margin-bottom: 52px;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--arctic);
-      margin-bottom: 14px;
-    }
-
-    .section-title {
-      font-family: var(--font-display);
-      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
-      font-weight: 600;
-      line-height: 1.07;
-      letter-spacing: -0.032em;
-      color: var(--text-primary);
-      margin-bottom: 16px;
-    }
-
-    .section-lead {
-      font-size: clamp(1.02rem, 1.4vw, 1.15rem);
-      line-height: 1.65;
-      color: var(--text-secondary);
-      font-weight: 400;
-    }
-
-    .gradient-text {
-      background: linear-gradient(110deg, var(--text-primary) 12%, var(--arctic) 52%, var(--lavender) 92%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    [data-appearance="light"] .gradient-text {
-      background: linear-gradient(110deg, #0b1220 10%, #2563eb 55%, #4f46e5 95%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    /* ==========================================================================
-       6. HERO SECTION
-       ========================================================================== */
-    .hero-section {
-      min-height: 100svh;
-      display: flex;
-      align-items: center;
-      padding: 132px 0 88px;
-    }
-
-    .hero-layout {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 44px;
-      align-items: center;
-    }
-
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 16px;
-      border-radius: var(--radius-pill);
+    .hero-meta {
       font-size: 0.82rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      margin-bottom: 28px;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--cyan);
-      box-shadow: 0 0 12px var(--cyan);
-      animation: pulseDot 2.8s ease-in-out infinite;
-    }
-
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.55; transform: scale(0.85); }
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
     }
 
     .hero-title {
-      font-family: var(--font-display);
-      font-size: clamp(3rem, 6.8vw, 5.4rem);
-      font-weight: 700;
-      line-height: 1.01;
-      letter-spacing: -0.04em;
+      font-size: clamp(2.4rem, 5.2vw, 3.85rem);
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      line-height: 1.08;
+      max-width: 780px;
       margin-bottom: 24px;
     }
 
-    .hero-subtitle {
-      font-size: clamp(1.06rem, 1.6vw, 1.24rem);
-      line-height: 1.65;
-      color: var(--text-secondary);
-      max-width: 600px;
-      margin-bottom: 36px;
+    .hero-title em {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-style: italic;
       font-weight: 400;
+      font-size: 1.12em;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.02rem, 1.45vw, 1.16rem);
+      color: var(--ink-secondary);
+      max-width: 640px;
+      line-height: 1.7;
+      margin-bottom: 32px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
       align-items: center;
+      gap: 12px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 26px;
-      border-radius: var(--radius-pill);
-      font-size: 0.93rem;
-      font-weight: 600;
-      text-decoration: none;
-      border: 1px solid transparent;
-      transition: transform 0.3s var(--ease-apple), box-shadow 0.3s var(--ease-apple), background 0.25s ease, border-color 0.25s ease;
+      gap: 7px;
+      height: 40px;
+      padding: 0 18px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
     }
 
     .btn-primary {
-      background: var(--btn-primary-bg);
-      color: var(--btn-primary-text);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+      background: var(--ink);
+      color: var(--bg);
     }
 
     .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 16px 38px rgba(var(--accent-rgb), 0.28);
+      opacity: 0.9;
+      transform: translateY(-1px);
     }
 
-    .btn-glass {
-      color: var(--text-primary);
-      background: var(--glass-bg);
-      backdrop-filter: blur(22px) saturate(160%);
-      -webkit-backdrop-filter: blur(22px) saturate(160%);
-      border-color: var(--glass-border);
-      box-shadow: inset 0 1px 0 var(--glass-highlight);
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
     }
 
-    .btn-glass:hover {
-      transform: translateY(-2px);
-      background: var(--glass-bg-hover);
-      border-color: var(--glass-border-strong);
+    .btn-secondary:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
     }
 
-    .hero-hint {
-      margin-top: 38px;
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-tertiary);
-      letter-spacing: 0.06em;
-    }
-
-    .hero-hint-line {
-      width: 32px;
-      height: 1px;
-      background: linear-gradient(90deg, var(--arctic), transparent);
-    }
-
-    /* Spatial Hero Glass Card */
-    .hero-card {
-      padding: 28px;
-      border-radius: var(--radius-lg);
-      display: flex;
-      flex-direction: column;
+    /* Quick Facts Strip */
+    .facts-strip {
+      margin-top: 56px;
+      padding: 24px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
       gap: 20px;
     }
 
-    .hero-card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--divider);
-    }
-
-    .hero-card-title {
-      font-family: var(--font-mono);
+    .fact-label {
       font-size: 0.72rem;
-      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--arctic);
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
     }
 
-    .window-dots {
-      display: flex;
-      gap: 6px;
-    }
-    .window-dots span {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.2);
-    }
-    [data-appearance="light"] .window-dots span {
-      background: rgba(15, 23, 42, 0.16);
+    .fact-value {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink);
     }
 
-    .identity-rows {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
+    /* ==========================================================================
+       5. SECTIONS & SHARED STRUCTURE
+       ========================================================================== */
+    section.block {
+      padding: 72px 0;
+      scroll-margin-top: 72px;
+      border-bottom: 1px solid var(--border);
     }
 
-    .identity-row {
+    section.block:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 12px;
-      font-size: 0.88rem;
-    }
-
-    .identity-row .label {
-      color: var(--text-tertiary);
-      font-size: 0.8rem;
-      white-space: nowrap;
-    }
-
-    .identity-row .val {
-      color: var(--text-primary);
-      font-weight: 500;
-      text-align: right;
-    }
-
-    .focus-tags {
-      display: flex;
       flex-wrap: wrap;
-      gap: 7px;
-      padding-top: 14px;
-      border-top: 1px solid var(--divider);
+      gap: 12px 24px;
+      margin-bottom: 36px;
     }
 
-    .tag-pill {
-      padding: 5px 11px;
-      border-radius: var(--radius-pill);
-      font-size: 0.75rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
+    .section-title {
+      font-size: clamp(1.5rem, 2.6vw, 1.95rem);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .section-note {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      max-width: 460px;
     }
 
     /* ==========================================================================
-       7. ABOUT SECTION — EDITORIAL BENTO
+       6. PROJECTS
        ========================================================================== */
-    .about-grid {
+    .projects-grid {
       display: grid;
-      grid-template-columns: 1.35fr 0.9fr;
-      gap: 24px;
-      align-items: stretch;
-    }
-
-    .about-editorial {
-      padding: 38px;
-      border-radius: var(--radius-lg);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .about-editorial p {
-      font-size: 1.04rem;
-      line-height: 1.75;
-      color: var(--text-secondary);
-    }
-
-    .about-editorial p strong {
-      color: var(--text-primary);
-      font-weight: 600;
-    }
-
-    .about-pillars {
-      display: grid;
-      grid-template-rows: repeat(3, 1fr);
-      gap: 16px;
-    }
-
-    .pillar-card {
-      padding: 24px 26px;
-      border-radius: var(--radius-md);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .pillar-card .kicker {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--arctic);
-    }
-
-    .pillar-card h3 {
-      font-family: var(--font-display);
-      font-size: 1.12rem;
-      font-weight: 600;
-      letter-spacing: -0.015em;
-    }
-
-    .pillar-card p {
-      font-size: 0.89rem;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-
-    /* ==========================================================================
-       8. PROJECTS & VENTURES — FLAGSHIP SHOWCASE
-       ========================================================================== */
-    .ventures-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 24px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
     }
 
     .project-card {
-      grid-column: span 6;
-      padding: 34px;
-      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 24px;
+      gap: 22px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
     }
 
-    .project-card.featured {
-      grid-column: span 6;
+    .project-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-card);
+      transform: translateY(-2px);
     }
 
-    /* Distinct subtle identity tint per project */
-    .project-the1 { --proj-accent: #38bdf8; --proj-rgb: 56, 189, 248; }
-    .project-kerniq { --proj-accent: #818cf8; --proj-rgb: 129, 140, 248; }
-    .project-aarambh { --proj-accent: #22d3ee; --proj-rgb: 34, 211, 238; }
-    .project-cci { --proj-accent: #60a5fa; --proj-rgb: 96, 165, 250; }
-
-    .project-visual {
-      position: relative;
-      height: 148px;
-      border-radius: 18px;
-      padding: 20px;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 85% 20%, rgba(var(--proj-rgb), 0.24), transparent 62%),
-        linear-gradient(145deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.015));
-      border: 1px solid rgba(var(--proj-rgb), 0.22);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    [data-appearance="light"] .project-visual {
-      background:
-        radial-gradient(circle at 85% 20%, rgba(var(--proj-rgb), 0.18), transparent 65%),
-        linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(241, 245, 249, 0.72));
-    }
-
-    .project-visual-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .project-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 13px;
+    .project-card.wide {
+      grid-column: span 2;
       display: grid;
-      place-items: center;
-      background: rgba(var(--proj-rgb), 0.16);
-      border: 1px solid rgba(var(--proj-rgb), 0.32);
-      color: var(--proj-accent);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: stretch;
     }
 
-    .project-status {
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      color: var(--proj-accent);
-      background: rgba(var(--proj-rgb), 0.12);
-      border: 1px solid rgba(var(--proj-rgb), 0.28);
-    }
-
-    .project-visual-caption {
-      font-family: var(--font-mono);
-      font-size: 0.73rem;
-      color: var(--text-tertiary);
+    .project-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
     }
 
-    .project-body h3 {
-      font-family: var(--font-display);
-      font-size: 1.65rem;
+    .project-name {
+      font-size: 1.28rem;
       font-weight: 600;
-      letter-spacing: -0.025em;
-      margin-bottom: 10px;
+      letter-spacing: -0.02em;
     }
 
-    .project-body p {
-      font-size: 0.95rem;
-      line-height: 1.68;
-      color: var(--text-secondary);
+    .status-tag {
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--ink-secondary);
+      white-space: nowrap;
     }
 
-    .project-points {
-      margin-top: 16px;
+    .status-tag.live {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .project-desc {
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+
+    .project-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 7px;
     }
 
-    .project-points li {
+    .project-list li {
       position: relative;
-      padding-left: 16px;
-      font-size: 0.89rem;
-      color: var(--text-secondary);
+      padding-left: 14px;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
       line-height: 1.55;
     }
 
-    .project-points li::before {
-      content: "";
+    .project-list li::before {
+      content: "–";
       position: absolute;
       left: 0;
-      top: 9px;
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--proj-accent);
+      color: var(--ink-muted);
     }
 
-    .project-points li strong {
-      color: var(--text-primary);
-      font-weight: 600;
+    .project-list strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* Clean spec box on featured project */
+    .project-spec {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.84rem;
+    }
+
+    .spec-row:last-of-type {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .spec-row span:first-child {
+      color: var(--ink-muted);
+    }
+
+    .spec-row span:last-child {
+      color: var(--ink);
+      font-weight: 500;
+      text-align: right;
     }
 
     .project-footer {
@@ -1040,700 +511,262 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      padding-top: 18px;
-      border-top: 1px solid var(--divider);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
     }
 
-    .tech-row {
+    .tags {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
     }
 
-    .tech-chip {
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      color: var(--text-secondary);
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
+    .tag {
+      font-size: 0.74rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--tag-bg);
+      color: var(--ink-secondary);
     }
 
-    .project-link {
+    .text-link {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--accent);
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.87rem;
-      font-weight: 600;
-      color: var(--proj-accent);
-      text-decoration: none;
-      transition: gap 0.25s var(--ease-apple), opacity 0.2s ease;
+      gap: 4px;
     }
 
-    .project-link:hover {
-      gap: 10px;
+    .text-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
     /* ==========================================================================
-       9. ACHIEVEMENTS — EDITORIAL HONORS GRID
+       7. EXPERIENCE & LEADERSHIP LIST
        ========================================================================== */
-    .achievements-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-
-    .award-card {
-      padding: 28px 24px;
-      border-radius: var(--radius-md);
+    .entry-list {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
     }
 
-    .award-badge {
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
+    .entry-row {
       display: grid;
-      place-items: center;
-      background: linear-gradient(145deg, rgba(var(--accent-rgb), 0.2), rgba(var(--lavender-rgb), 0.1));
-      border: 1px solid rgba(var(--accent-rgb), 0.3);
-      color: var(--arctic);
-    }
-
-    .award-metric {
-      font-family: var(--font-display);
-      font-size: 2rem;
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      line-height: 1.1;
-      margin-bottom: 6px;
-    }
-
-    .award-title {
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-
-    .award-desc {
-      font-size: 0.86rem;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-
-    .award-meta {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--text-tertiary);
-      padding-top: 14px;
-      border-top: 1px solid var(--divider);
-    }
-
-    /* ==========================================================================
-       10. EXPERIENCE & LEADERSHIP — CHRONOLOGICAL LIQUID GLASS TIMELINE
-       ========================================================================== */
-    .timeline {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-      padding-left: 34px;
-    }
-
-    .timeline::before {
-      content: "";
-      position: absolute;
-      top: 12px;
-      bottom: 12px;
-      left: 7px;
-      width: 1px;
-      background: linear-gradient(180deg, var(--arctic), rgba(var(--accent-rgb), 0.35), transparent);
-    }
-
-    .timeline-item {
-      position: relative;
-      padding: 28px 30px;
-      border-radius: var(--radius-md);
-      display: grid;
-      grid-template-columns: 200px 1fr;
+      grid-template-columns: 170px 1fr;
       gap: 24px;
-      align-items: start;
+      padding: 22px 0;
+      border-top: 1px solid var(--border);
     }
 
-    .timeline-node {
-      position: absolute;
-      left: -34px;
-      top: 34px;
-      width: 15px;
-      height: 15px;
-      border-radius: 50%;
-      background: var(--bg-base);
-      border: 2px solid var(--arctic);
-      box-shadow: 0 0 0 5px rgba(var(--accent-rgb), 0.14);
+    .entry-row:last-child {
+      border-bottom: 1px solid var(--border);
     }
 
-    .timeline-period {
-      font-family: var(--font-mono);
+    .entry-period {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      padding-top: 3px;
+    }
+
+    .entry-role {
+      font-size: 1.02rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin-bottom: 2px;
+    }
+
+    .entry-org {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    .entry-desc {
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+      max-width: 680px;
+    }
+
+    /* ==========================================================================
+       8. EDUCATION & HONORS (TWO-COLUMN EDITORIAL)
+       ========================================================================== */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .subhead {
       font-size: 0.76rem;
-      color: var(--arctic);
-      letter-spacing: 0.06em;
       text-transform: uppercase;
-      margin-bottom: 6px;
+      letter-spacing: 0.09em;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
     }
 
-    .timeline-org {
-      font-size: 0.86rem;
-      color: var(--text-tertiary);
+    .edu-item {
+      padding: 20px 0;
+      border-top: 1px solid var(--border);
     }
 
-    .timeline-content h3 {
-      font-family: var(--font-display);
-      font-size: 1.24rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
+    .edu-item:last-child {
+      border-bottom: 1px solid var(--border);
     }
 
-    .timeline-content p {
-      font-size: 0.94rem;
-      color: var(--text-secondary);
-      line-height: 1.65;
-    }
-
-    /* ==========================================================================
-       11. EDUCATION — EDITORIAL JOURNEY
-       ========================================================================== */
-    .edu-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-
-    .edu-card {
-      padding: 34px;
-      border-radius: var(--radius-lg);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 22px;
-    }
-
-    .edu-top {
+    .edu-head {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 4px;
     }
 
-    .edu-location {
-      font-family: var(--font-mono);
-      font-size: 0.73rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--arctic);
-      margin-bottom: 8px;
-    }
-
-    .edu-card h3 {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
+    .edu-school {
+      font-size: 1rem;
       font-weight: 600;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.015em;
     }
 
-    .edu-pill {
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-secondary);
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
+    .edu-place {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
       white-space: nowrap;
     }
 
-    .edu-card p {
-      font-size: 0.95rem;
-      color: var(--text-secondary);
-      line-height: 1.68;
+    .edu-desc {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+      margin-top: 6px;
     }
 
-    .edu-highlights {
+    .honor-row {
       display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-top: 16px;
-      border-top: 1px solid var(--divider);
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 15px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .honor-row:last-child {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .honor-name {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .honor-sub {
+      font-size: 0.83rem;
+      color: var(--ink-secondary);
+      margin-top: 2px;
+    }
+
+    .honor-badge {
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     /* ==========================================================================
-       12. EXPERIMENTS, RESEARCH & THE INTERACTIVE LABORATORY
+       9. ABOUT & AREAS OF INTEREST
        ========================================================================== */
-    .research-strip {
+    .about-layout {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-bottom: 32px;
-    }
-
-    .research-card {
-      padding: 30px;
-      border-radius: var(--radius-md);
-    }
-
-    .research-card h3 {
-      font-family: var(--font-display);
-      font-size: 1.28rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-    }
-
-    .principle-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .principle-list li {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      line-height: 1.6;
-      padding-left: 14px;
-      border-left: 2px solid rgba(var(--accent-rgb), 0.45);
-    }
-
-    .principle-list li strong {
-      color: var(--text-primary);
-    }
-
-    .topic-cloud {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 14px;
-    }
-
-    .topic-chip {
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-      font-size: 0.84rem;
-      font-weight: 500;
-      color: var(--text-primary);
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
-    }
-
-    /* Laboratory Segmented Control */
-    .lab-shell {
-      padding: 28px;
-      border-radius: var(--radius-lg);
-    }
-
-    .lab-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding: 6px;
-      border-radius: 18px;
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
-      margin-bottom: 28px;
-    }
-
-    .lab-tab {
-      padding: 9px 16px;
-      border-radius: 12px;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--text-secondary);
-      font-size: 0.84rem;
-      font-weight: 500;
-      transition: all 0.25s var(--ease-apple);
-    }
-
-    .lab-tab:hover {
-      color: var(--text-primary);
-      background: var(--control-bg-hover);
-    }
-
-    .lab-tab.active {
-      color: var(--text-primary);
-      background: rgba(var(--accent-rgb), 0.18);
-      border-color: rgba(var(--accent-rgb), 0.36);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
-    }
-
-    .lab-panel {
-      display: none;
-    }
-
-    .lab-panel.active {
-      display: block;
-      animation: fadePanel 0.35s var(--ease-apple);
-    }
-
-    @keyframes fadePanel {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .lab-split {
-      display: grid;
-      grid-template-columns: 0.95fr 1.25fr;
-      gap: 28px;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 44px;
       align-items: start;
     }
 
-    .lab-heading {
-      font-family: var(--font-display);
-      font-size: 1.32rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-
-    .lab-sub {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-      margin-bottom: 20px;
-      line-height: 1.6;
-    }
-
-    .control-group {
-      margin-bottom: 14px;
-    }
-
-    .control-group label {
+    .about-prose {
       display: flex;
-      justify-content: space-between;
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--text-secondary);
-      margin-bottom: 6px;
+      flex-direction: column;
+      gap: 16px;
+      font-size: 0.97rem;
+      color: var(--ink-secondary);
+      line-height: 1.75;
     }
 
-    .control-group input[type="range"] {
-      width: 100%;
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-
-    /* Lab 01: Liquid Glass Optics */
-    .glass-stage {
-      position: relative;
-      height: 360px;
-      border-radius: 22px;
-      overflow: hidden;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--glass-border);
-      background: linear-gradient(135deg, #0b1635 0%, #0d3b66 48%, #1e1b4b 100%);
-    }
-
-    .stage-orb {
-      position: absolute;
-      border-radius: 50%;
-    }
-
-    #live-glass-card {
-      position: relative;
-      z-index: 2;
-      width: min(290px, calc(100% - 32px));
-      padding: 26px;
-      border-radius: 24px;
-      color: #f8fafc;
-    }
-
-    /* Lab 02: AI Attention */
-    .token-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
-    .token-chip {
-      padding: 8px 15px;
-      border-radius: 12px;
-      font-family: var(--font-mono);
-      font-size: 0.84rem;
-      border: 1px solid var(--glass-border);
-      background: var(--control-bg);
-      color: var(--text-primary);
-      transition: all 0.2s ease;
-    }
-
-    .token-chip:hover {
-      border-color: var(--glass-border-strong);
-    }
-
-    .token-chip.selected {
-      background: var(--accent-strong);
-      border-color: var(--arctic);
-      color: #ffffff;
-      box-shadow: 0 6px 18px rgba(var(--accent-rgb), 0.35);
-    }
-
-    .attention-box {
-      padding: 22px;
-      border-radius: 18px;
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
-    }
-
-    .att-bar-row {
-      display: grid;
-      grid-template-columns: 110px 1fr 48px;
-      align-items: center;
-      gap: 12px;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-    }
-
-    .att-track {
-      height: 8px;
-      border-radius: var(--radius-pill);
-      background: rgba(148, 163, 184, 0.14);
-      overflow: hidden;
-    }
-
-    .att-fill {
-      height: 100%;
-      border-radius: var(--radius-pill);
-      background: linear-gradient(90deg, var(--electric), var(--cyan));
-      transition: width 0.35s var(--ease-apple);
-    }
-
-    /* Canvases */
-    .sim-canvas {
-      width: 100%;
-      height: 340px;
-      border-radius: 20px;
-      background: var(--sim-bg);
-      border: 1px solid var(--glass-border);
-      display: block;
-    }
-
-    .readout-box {
-      padding: 14px 16px;
-      border-radius: 14px;
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--arctic);
-      margin-top: 16px;
-    }
-
-    .sim-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-
-    .seg-group {
-      display: inline-flex;
-      gap: 6px;
-      padding: 4px;
-      border-radius: var(--radius-pill);
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
-    }
-
-    .seg-btn {
-      padding: 7px 14px;
-      border-radius: var(--radius-pill);
-      border: none;
-      background: transparent;
-      color: var(--text-secondary);
-      font-size: 0.8rem;
+    .about-prose strong {
+      color: var(--ink);
       font-weight: 500;
-      transition: all 0.2s ease;
     }
 
-    .seg-btn.active,
-    .seg-btn:hover {
-      background: var(--accent-strong);
-      color: #ffffff;
+    .interest-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
     }
 
-    /* Lab 06: Kerniq Shell */
-    .term-window {
-      border-radius: 20px;
-      overflow: hidden;
-      background: rgba(5, 9, 20, 0.92);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 22px 50px rgba(2, 6, 18, 0.45);
-      color: #cbd5e1;
-      font-family: var(--font-mono);
-      font-size: 0.84rem;
-    }
-
-    .term-chrome {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 11px 16px;
-      background: rgba(255, 255, 255, 0.04);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      font-size: 0.74rem;
-      color: #94a3b8;
-    }
-
-    .term-dots {
-      display: flex;
-      gap: 7px;
-    }
-    .term-dots span {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-    }
-    .term-dots span:nth-child(1) { background: #ef4444; opacity: 0.8; }
-    .term-dots span:nth-child(2) { background: #f59e0b; opacity: 0.8; }
-    .term-dots span:nth-child(3) { background: #22c55e; opacity: 0.8; }
-
-    .term-body {
-      padding: 18px 20px;
-    }
-
-    .term-output {
-      min-height: 220px;
-      max-height: 300px;
-      overflow-y: auto;
-      line-height: 1.7;
-      white-space: pre-wrap;
-      margin-bottom: 14px;
-    }
-
-    .term-output .t-accent { color: #7dd3fc; }
-    .term-output .t-cmd { color: #ffffff; font-weight: 600; }
-    .term-output .t-lav { color: #a5b4fc; }
-    .term-output .t-err { color: #fb7185; }
-
-    .term-input-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding-top: 12px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .term-input {
-      flex: 1;
-      background: transparent;
-      border: none;
-      color: #ffffff;
-      font-family: var(--font-mono);
-      font-size: 0.84rem;
-      outline: none;
-    }
-
-    .term-chips {
+    .interest-list {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 14px;
-    }
-
-    .term-chip {
-      padding: 5px 11px;
-      border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      color: #cbd5e1;
-      font-family: var(--font-mono);
-      font-size: 0.73rem;
-      transition: all 0.2s ease;
-    }
-
-    .term-chip:hover {
-      border-color: #7dd3fc;
-      color: #ffffff;
-      background: rgba(125, 211, 252, 0.14);
+      margin-top: 12px;
     }
 
     /* ==========================================================================
-       13. CONTACT & FOOTER
+       10. CONTACT & FOOTER
        ========================================================================== */
-    .contact-panel {
-      padding: 52px 44px;
-      border-radius: 32px;
+    .contact-grid {
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
+      grid-template-columns: 1.1fr 0.9fr;
       gap: 36px;
-      align-items: center;
-      overflow: hidden;
+      align-items: start;
     }
 
-    .contact-panel::after {
-      content: "";
-      position: absolute;
-      width: 380px;
-      height: 380px;
-      right: -120px;
-      top: -120px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(var(--accent-rgb), 0.22), transparent 70%);
-      pointer-events: none;
+    .contact-copy {
+      font-size: 0.97rem;
+      color: var(--ink-secondary);
+      line-height: 1.7;
+      max-width: 460px;
     }
 
-    .contact-links {
+    .link-rows {
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      position: relative;
-      z-index: 2;
     }
 
-    .contact-tile {
+    .link-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 16px 20px;
-      border-radius: 16px;
-      text-decoration: none;
-      color: var(--text-primary);
-      background: var(--control-bg);
-      border: 1px solid var(--glass-border);
-      transition: transform 0.25s var(--ease-apple), border-color 0.25s ease, background 0.25s ease;
+      padding: 14px 0;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      transition: color 0.16s ease;
     }
 
-    .contact-tile:hover {
-      transform: translateX(4px);
-      background: var(--control-bg-hover);
-      border-color: var(--glass-border-strong);
+    .link-row:last-child {
+      border-bottom: 1px solid var(--border);
     }
 
-    .contact-tile .meta {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-tertiary);
-      display: block;
+    .link-row span:first-child {
+      color: var(--ink-muted);
+      font-size: 0.84rem;
     }
 
-    .contact-tile .label {
-      font-weight: 600;
-      font-size: 0.94rem;
+    .link-row span:last-child {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .link-row:hover span:last-child {
+      color: var(--accent);
     }
 
     footer {
-      position: relative;
-      z-index: 10;
-      padding: 40px 0 54px;
-      border-top: 1px solid var(--divider);
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
     }
 
     .footer-inner {
@@ -1741,134 +774,46 @@
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 16px;
-      font-size: 0.85rem;
-      color: var(--text-tertiary);
+      gap: 12px;
     }
 
     .footer-links {
       display: flex;
-      align-items: center;
       gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a {
-      text-decoration: none;
-      color: var(--text-secondary);
-      transition: color 0.2s ease;
     }
 
     .footer-links a:hover {
-      color: var(--text-primary);
+      color: var(--ink);
     }
 
-    /* ==========================================================================
-       14. COMMAND PALETTE (⌘K) & TOAST
-       ========================================================================== */
-    .cmd-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 18, 0.62);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      z-index: 1200;
-      display: flex;
-      align-items: flex-start;
-      justify-content: center;
-      padding-top: 14vh;
+    /* Subtle reveal on scroll */
+    .fade-in {
       opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.22s ease;
+      transform: translateY(12px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
     }
 
-    .cmd-backdrop.open {
+    .fade-in.visible {
       opacity: 1;
-      pointer-events: auto;
+      transform: none;
     }
 
-    .cmd-modal {
-      width: min(560px, calc(100% - 32px));
-      border-radius: 22px;
-      overflow: hidden;
-      background: var(--bg-solid-card);
-      backdrop-filter: blur(36px) saturate(180%);
-      -webkit-backdrop-filter: blur(36px) saturate(180%);
-      border: 1px solid var(--glass-border-strong);
-      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55);
-      transform: translateY(-10px) scale(0.98);
-      transition: transform 0.25s var(--ease-apple);
-    }
-
-    .cmd-backdrop.open .cmd-modal {
-      transform: translateY(0) scale(1);
-    }
-
-    .cmd-input-wrap {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--divider);
-    }
-
-    .cmd-input {
-      flex: 1;
-      background: transparent;
-      border: none;
-      color: var(--text-primary);
-      font-size: 0.96rem;
-      outline: none;
-    }
-
-    .cmd-list {
-      max-height: 330px;
-      overflow-y: auto;
-      padding: 8px;
-    }
-
-    .cmd-item {
-      width: 100%;
-      padding: 11px 14px;
-      border-radius: 12px;
-      border: none;
-      background: transparent;
-      color: var(--text-secondary);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.89rem;
-      text-align: left;
-      transition: background 0.15s ease, color 0.15s ease;
-    }
-
-    .cmd-item:hover,
-    .cmd-item.selected {
-      background: rgba(var(--accent-rgb), 0.16);
-      color: var(--text-primary);
-    }
-
-    .cmd-item .meta {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.08em;
-      color: var(--arctic);
-    }
-
+    /* Toast */
     .toast {
       position: fixed;
       bottom: 24px;
       right: 24px;
-      z-index: 1400;
-      padding: 11px 18px;
-      border-radius: var(--radius-pill);
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--text-primary);
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.83rem;
+      font-weight: 500;
       opacity: 0;
-      transform: translateY(12px);
+      transform: translateY(8px);
       pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s var(--ease-apple);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 200;
     }
 
     .toast.show {
@@ -1877,844 +822,475 @@
     }
 
     /* ==========================================================================
-       15. RESPONSIVE COMPOSITIONS
+       11. RESPONSIVE
        ========================================================================== */
-    @media (max-width: 1040px) {
-      .hero-layout {
-        grid-template-columns: 1fr;
-        gap: 32px;
-      }
-      .achievements-grid {
+    @media (max-width: 860px) {
+      .facts-strip {
         grid-template-columns: repeat(2, 1fr);
       }
-      .about-grid,
-      .edu-grid,
-      .research-strip,
-      .contact-panel {
+      .project-card.wide {
         grid-template-columns: 1fr;
       }
-      .project-card,
-      .project-card.featured {
-        grid-column: span 12;
+      .projects-grid,
+      .two-col,
+      .about-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .project-card.wide {
+        grid-column: span 1;
       }
     }
 
-    @media (max-width: 860px) {
-      .nav-links,
-      .nav-cta,
-      #openCmdBtn {
+    @media (max-width: 680px) {
+      .nav-links {
         display: none;
       }
-      .mobile-menu-btn {
+      .menu-btn {
         display: inline-flex;
+        align-items: center;
       }
-      .lab-split {
+      .hero {
+        padding: 56px 0 44px;
+      }
+      section.block {
+        padding: 54px 0;
+      }
+      .entry-row {
         grid-template-columns: 1fr;
+        gap: 6px;
       }
-      .timeline-item {
-        grid-template-columns: 1fr;
-        gap: 10px;
-        padding: 22px 22px;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        width: calc(100% - 28px);
-      }
-      section.section {
-        padding: 80px 0;
-      }
-      .hero-section {
-        padding: 112px 0 64px;
-      }
-      .achievements-grid {
-        grid-template-columns: 1fr;
-      }
-      .about-editorial,
-      .project-card,
-      .edu-card,
-      .lab-shell,
-      .contact-panel {
-        padding: 24px 20px;
-      }
-      .hero-actions {
-        flex-direction: column;
-        align-items: stretch;
-      }
-      .btn {
-        width: 100%;
+      .project-card {
+        padding: 22px;
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .ambient-orb, .status-dot { animation: none; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .glass-interactive:hover { transform: none; }
+      .fade-in { opacity: 1; transform: none; transition: none; }
     }
   </style>
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Skip to content</a>
-  <div id="scroll-progress" aria-hidden="true"></div>
+  <a href="#main" class="skip-link">Skip to content</a>
 
-  <!-- Atmospheric Background -->
-  <div class="ambient-field" aria-hidden="true">
-    <div class="ambient-orb orb-1"></div>
-    <div class="ambient-orb orb-2"></div>
-    <div class="ambient-orb orb-3"></div>
-  </div>
-  <div class="ambient-grid" aria-hidden="true"></div>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Samar Agshikar</a>
 
-  <!-- Floating Liquid Glass Navigation -->
-  <header class="nav-shell">
-    <nav id="navbar" aria-label="Primary Navigation">
-      <a href="#top" class="brand">
-        <span class="brand-mark" aria-hidden="true">S</span>
-        <span>Samar Agshikar</span>
-      </a>
-
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#ventures">Projects</a>
-        <a href="#achievements">Achievements</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
         <a href="#experience">Leadership</a>
-        <a href="#education">Education</a>
-        <a href="#laboratory">Lab</a>
-      </div>
+        <a href="#credentials">Education &amp; Honors</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-      <div class="nav-actions">
-        <button class="icon-pill" id="appearanceToggle" aria-label="Switch appearance mode" title="Switch Dark / Light Glass">
-          <span id="appearanceIcon" aria-hidden="true">◐</span>
+      <div class="nav-controls">
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
         </button>
-        <button class="icon-pill mono" id="openCmdBtn" aria-label="Open command palette">⌘K</button>
-        <a href="#contact" class="nav-cta">Connect</a>
-        <button class="icon-pill mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileNav">Menu</button>
       </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="#work">Work</a>
+      <a href="#experience">Leadership</a>
+      <a href="#credentials">Education &amp; Honors</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <!-- Mobile Liquid Glass Drawer -->
-  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
-    <a href="#about">About <span>01</span></a>
-    <a href="#ventures">Projects &amp; Ventures <span>02</span></a>
-    <a href="#achievements">Achievements <span>03</span></a>
-    <a href="#experience">Experience &amp; Leadership <span>04</span></a>
-    <a href="#education">Education <span>05</span></a>
-    <a href="#laboratory">Research &amp; Lab <span>06</span></a>
-    <a href="#contact">Contact <span>07</span></a>
-  </div>
-
-  <main id="main-content">
-    <!-- ========================================================================
-         HERO SECTION
-         ======================================================================== -->
-    <section id="top" class="hero-section">
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
       <div class="container">
-        <div class="hero-layout">
+        <div class="hero-meta mono">
+          <span>Ahmedabad, India</span>
+          <span>·</span>
+          <span>Grade 8, Adani International School</span>
+          <span>·</span>
+          <span>English &amp; German</span>
+        </div>
+
+        <h1 class="hero-title">
+          Student, software developer, and builder of <em>useful</em> systems.
+        </h1>
+
+        <p class="hero-lead">
+          I'm Samar Agshikar. I build practical software across artificial intelligence, student productivity, accessibility, and developer tools—including <strong>THE 1</strong>, <strong>KerniqOS</strong>, and <strong>Aarambh Gaze</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View Projects</a>
+          <a href="https://linkedin.com/in/samar-agshikar" target="_blank" rel="noreferrer" class="btn btn-secondary">LinkedIn &nearr;</a>
+          <a href="https://github.com/samar-agshikar" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub &nearr;</a>
+          <a href="https://the-1.app" target="_blank" rel="noreferrer" class="btn btn-secondary">THE 1 &nearr;</a>
+        </div>
+
+        <div class="facts-strip">
           <div>
-            <div class="status-pill glass">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span>Grade 8 · Adani International School, Ahmedabad</span>
+            <div class="fact-label mono">Current Focus</div>
+            <div class="fact-value">THE 1 (V3.0) &amp; KerniqOS</div>
+          </div>
+          <div>
+            <div class="fact-label mono">Background</div>
+            <div class="fact-value">Germany &amp; India</div>
+          </div>
+          <div>
+            <div class="fact-label mono">Leadership</div>
+            <div class="fact-value">Round Square Ambassador</div>
+          </div>
+          <div>
+            <div class="fact-label mono">Interests</div>
+            <div class="fact-value">AI, Operating Systems, Math</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work" class="block">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2 class="section-title">Selected Work</h2>
+          <p class="section-note">Products shipped today alongside longer-term systems and accessibility projects.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- THE 1 (Featured) -->
+          <article class="project-card wide fade-in">
+            <div>
+              <div class="project-top">
+                <h3 class="project-name">THE 1</h3>
+                <span class="status-tag live mono">Live · V3.0</span>
+              </div>
+              <p class="project-desc">
+                An all-in-one, local-first student workspace built to replace the pile of separate apps students juggle during a term. It runs in the browser without requiring an account and keeps timetables, rich notes, homework, spaced-repetition revision, flashcards, and a context-aware AI tutor in one calm interface.
+              </p>
+              <ul class="project-list">
+                <li><strong>Built end-to-end:</strong> Designed the product architecture, interface, school pilot testing, and V3.0 release.</li>
+                <li><strong>Evidence-based study tools:</strong> Retrieval practice, spaced review, note-generated quizzes, and original study guides on active recall and exam planning.</li>
+              </ul>
+              <div class="project-footer" style="margin-top: 22px;">
+                <div class="tags">
+                  <span class="tag">EdTech</span>
+                  <span class="tag">AI Tutor</span>
+                  <span class="tag">Local-First Web</span>
+                </div>
+                <a href="https://the-1.app" target="_blank" rel="noreferrer" class="text-link">Visit the-1.app &nearr;</a>
+              </div>
             </div>
 
-            <h1 class="hero-title">
-              <span class="gradient-text">Samar Agshikar.</span><br />
-              Building thoughtful software from first principles.
-            </h1>
+            <div class="project-spec">
+              <div>
+                <div class="subhead mono" style="margin-bottom: 12px;">Product Overview</div>
+                <div class="spec-row">
+                  <span>Release</span>
+                  <span class="mono">V3.0</span>
+                </div>
+                <div class="spec-row">
+                  <span>Storage</span>
+                  <span>Local on device</span>
+                </div>
+                <div class="spec-row">
+                  <span>Core Modules</span>
+                  <span>Notes, Timetable, Homework, Revision, AI</span>
+                </div>
+                <div class="spec-row">
+                  <span>Extras</span>
+                  <span>Free Study Guides</span>
+                </div>
+              </div>
+              <div style="font-size: 0.82rem; color: var(--ink-muted);">
+                Support &amp; feedback: <a href="mailto:info@the-1.app" style="color: var(--ink); text-decoration: underline; text-underline-offset: 2px;">info@the-1.app</a>
+              </div>
+            </div>
+          </article>
 
-            <p class="hero-subtitle">
-              Student, software engineer, and young technology entrepreneur working across artificial intelligence, operating systems, human-computer interaction, and accessibility—turning ambitious ideas into real, usable products.
-            </p>
-
-            <div class="hero-actions">
-              <a href="#ventures" class="btn btn-primary">Explore Projects &darr;</a>
-              <a href="#laboratory" class="btn btn-glass">Open Interactive Lab</a>
-              <a href="https://github.com/samar-agshikar" target="_blank" rel="noreferrer" class="btn btn-glass">GitHub &nearr;</a>
+          <!-- KerniqOS -->
+          <article class="project-card fade-in">
+            <div>
+              <div class="project-top">
+                <h3 class="project-name">KerniqOS</h3>
+                <span class="status-tag mono">Active Development</span>
+              </div>
+              <p class="project-desc">
+                My primary long-term venture: an AI-assisted creation and launch ecosystem exploring how developers build software and interact with devices.
+              </p>
+              <ul class="project-list">
+                <li><strong>Current milestone:</strong> A cross-platform developer desktop application with intelligent, device-aware environments.</li>
+                <li><strong>Long-term direction:</strong> Gesture-based human-computer interaction and a custom Linux-based operating system.</li>
+              </ul>
             </div>
 
-            <div class="hero-hint">
-              <span class="hero-hint-line"></span>
-              <span>PRESS ⌘K FOR QUICK NAVIGATION</span>
+            <div class="project-footer">
+              <div class="tags">
+                <span class="tag">Developer Tools</span>
+                <span class="tag">Gesture HCI</span>
+                <span class="tag">Linux OS</span>
+              </div>
+              <span class="mono" style="font-size: 0.78rem; color: var(--ink-muted);">Primary Venture</span>
+            </div>
+          </article>
+
+          <!-- Aarambh Gaze -->
+          <article class="project-card fade-in">
+            <div>
+              <div class="project-top">
+                <h3 class="project-name">Aarambh Gaze</h3>
+                <span class="status-tag mono">Accessibility</span>
+              </div>
+              <p class="project-desc">
+                An assistive communication project using eye and head tracking to support hands-free digital interaction and expression for people with motor or speech limitations.
+              </p>
+              <ul class="project-list">
+                <li><strong>Focus:</strong> Exploring low-friction gaze and head-movement controls as an accessible everyday communication bridge.</li>
+              </ul>
+            </div>
+
+            <div class="project-footer">
+              <div class="tags">
+                <span class="tag">Assistive Tech</span>
+                <span class="tag">Eye Tracking</span>
+                <span class="tag">Head Tracking</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- College Chances India -->
+          <article class="project-card wide fade-in" style="grid-template-columns: 1fr;">
+            <div>
+              <div class="project-top">
+                <h3 class="project-name">College Chances India (CCI)</h3>
+                <span class="status-tag mono">Education Platform</span>
+              </div>
+              <p class="project-desc" style="max-width: 740px;">
+                An AI-assisted university discovery and admission-chances platform built to help Indian students evaluate pathways across exams like JEE, NEET, and CUET without relying on expensive admissions consultancies.
+              </p>
+              <div class="project-footer">
+                <div class="tags">
+                  <span class="tag">Higher Education</span>
+                  <span class="tag">AI Guidance</span>
+                  <span class="tag">India</span>
+                </div>
+                <a href="https://collegechancesindia.com" target="_blank" rel="noreferrer" class="text-link">collegechancesindia.com &nearr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Leadership -->
+    <section id="experience" class="block">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2 class="section-title">Experience &amp; Leadership</h2>
+          <p class="section-note">Independent product work alongside student governance and community initiatives.</p>
+        </div>
+
+        <div class="entry-list fade-in">
+          <div class="entry-row">
+            <div class="entry-period mono">2026 — 2027</div>
+            <div>
+              <div class="entry-role">Round Square Ambassador &amp; Student Committee</div>
+              <div class="entry-org">Round Square · Adani International School</div>
+              <p class="entry-desc">Representing the school within the international Round Square network and contributing to student-led leadership, internationalism, and community programmes.</p>
             </div>
           </div>
 
-          <!-- Spatial Liquid Glass Identity Card -->
-          <aside class="hero-card glass glass-interactive" aria-label="Profile overview">
-            <div class="hero-card-header">
-              <span class="hero-card-title">Profile Snapshot</span>
-              <div class="window-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
+          <div class="entry-row">
+            <div class="entry-period mono">2026 — 2027</div>
+            <div>
+              <div class="entry-role">Student Council &amp; Culture and Events Team</div>
+              <div class="entry-org">Adani International School, Ahmedabad</div>
+              <p class="entry-desc">Representing peers on the Student Council and working with the Culture and Events team to plan and deliver school-wide events and student activities.</p>
+            </div>
+          </div>
+
+          <div class="entry-row">
+            <div class="entry-period mono">Community</div>
+            <div>
+              <div class="entry-role">Host &amp; Organizer — ADIS Hackathon</div>
+              <div class="entry-org">Adani International School Community</div>
+              <p class="entry-desc">Organizing a student hackathon to encourage collaborative building, rapid prototyping, and hands-on technical problem-solving among classmates.</p>
+            </div>
+          </div>
+
+          <div class="entry-row">
+            <div class="entry-period mono">Active</div>
+            <div>
+              <div class="entry-role">Creator &amp; Product Architect — THE 1</div>
+              <div class="entry-org">the-1.app</div>
+              <p class="entry-desc">Built and launched THE 1 through V3.0, coordinating a school pilot to refine the workspace directly from student usage and feedback.</p>
+            </div>
+          </div>
+
+          <div class="entry-row">
+            <div class="entry-period mono">Active</div>
+            <div>
+              <div class="entry-role">Founder &amp; Developer — KerniqOS</div>
+              <div class="entry-org">KerniqOS</div>
+              <p class="entry-desc">Leading architecture and design for a cross-platform developer workspace while researching gesture HCI and Linux systems engineering.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Honors -->
+    <section id="credentials" class="block">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2 class="section-title">Education, Honors &amp; Certifications</h2>
+        </div>
+
+        <div class="two-col fade-in">
+          <div>
+            <div class="subhead mono">Education</div>
+
+            <div class="edu-item">
+              <div class="edu-head">
+                <div class="edu-school">Adani International School</div>
+                <div class="edu-place mono">Grade 8 · Ahmedabad</div>
               </div>
+              <p class="edu-desc">
+                Pursuing an international curriculum with strong focus in mathematics and science alongside Student Council, Round Square, and independent software engineering.
+              </p>
             </div>
 
-            <div class="identity-rows">
-              <div class="identity-row">
-                <span class="label">Location</span>
-                <span class="val">Ahmedabad, India</span>
+            <div class="edu-item">
+              <div class="edu-head">
+                <div class="edu-school">Early International Education</div>
+                <div class="edu-place mono">Germany</div>
               </div>
-              <div class="identity-row">
-                <span class="label">School</span>
-                <span class="val">Adani International School</span>
+              <p class="edu-desc">
+                Lived and studied in Germany during foundational school years, developing bilingual fluency in English and German and an early appreciation for structured engineering.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="subhead mono">Honors &amp; Certifications</div>
+
+            <div class="honor-row">
+              <div>
+                <div class="honor-name">SOF Mathematics Olympiad</div>
+                <div class="honor-sub">Science Olympiad Foundation</div>
               </div>
-              <div class="identity-row">
-                <span class="label">Background</span>
-                <span class="val">Germany &amp; India · Bilingual (EN / DE)</span>
-              </div>
-              <div class="identity-row">
-                <span class="label">Flagship Work</span>
-                <span class="val">THE 1 · KerniqOS · Aarambh Gaze</span>
-              </div>
-              <div class="identity-row">
-                <span class="label">Leadership</span>
-                <span class="val">Student Council &amp; Round Square (2026–27)</span>
-              </div>
+              <div class="honor-badge mono">Gold Medal</div>
             </div>
 
-            <div class="focus-tags">
-              <span class="tag-pill">Artificial Intelligence</span>
-              <span class="tag-pill">Software Engineering</span>
-              <span class="tag-pill">Operating Systems</span>
-              <span class="tag-pill">Mathematics</span>
-              <span class="tag-pill">Aerospace</span>
+            <div class="honor-row">
+              <div>
+                <div class="honor-name">ASSET Mathematics</div>
+                <div class="honor-sub">Gold Distinction · Conceptual Problem-Solving</div>
+              </div>
+              <div class="honor-badge mono">98th %ile</div>
+            </div>
+
+            <div class="honor-row">
+              <div>
+                <div class="honor-name">ASSET Science</div>
+                <div class="honor-sub">Silver Distinction · Analytical Reasoning</div>
+              </div>
+              <div class="honor-badge mono">93rd %ile</div>
+            </div>
+
+            <div class="honor-row">
+              <div>
+                <div class="honor-name">Social Media Marketing Certification</div>
+                <div class="honor-sub">HubSpot Academy</div>
+              </div>
+              <div class="honor-badge mono">Certified</div>
+            </div>
+
+            <div class="honor-row">
+              <div>
+                <div class="honor-name">Bilingual Fluency</div>
+                <div class="honor-sub">English &amp; German</div>
+              </div>
+              <div class="honor-badge mono">EN / DE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="block">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2 class="section-title">About</h2>
+        </div>
+
+        <div class="about-layout fade-in">
+          <div class="about-prose">
+            <p>
+              I'm a <strong>Grade 8 student at Adani International School in Ahmedabad</strong> who enjoys understanding how complex software and physical systems work—and turning what I learn into tools people can actually use.
+            </p>
+            <p>
+              Growing up across <strong>Germany and India</strong> shaped how I approach both engineering and design: I value clarity, restraint, and reliability over unnecessary complexity.
+            </p>
+            <p>
+              I try to stay honest about the difference between what is already shipped and tested—like <strong>THE 1</strong>—and longer-term technical ambitions like <strong>KerniqOS</strong>, where I'm steadily learning systems programming, interface design, and AI tooling step by step.
+            </p>
+          </div>
+
+          <aside class="interest-box">
+            <div class="subhead mono" style="margin-bottom: 0;">Current Areas of Study</div>
+            <div class="interest-list">
+              <span class="tag">Artificial Intelligence</span>
+              <span class="tag">Operating Systems</span>
+              <span class="tag">Software Architecture</span>
+              <span class="tag">Human-Computer Interaction</span>
+              <span class="tag">Accessibility</span>
+              <span class="tag">Mathematics</span>
+              <span class="tag">Aerospace</span>
+              <span class="tag">Product Design</span>
             </div>
           </aside>
         </div>
       </div>
     </section>
 
-    <div class="container"><div class="section-divider"></div></div>
-
-    <!-- ========================================================================
-         ABOUT SECTION
-         ======================================================================== -->
-    <section id="about" class="section">
+    <!-- Contact -->
+    <section id="contact" class="block">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">01 / About</span>
-          <h2 class="section-title">You don't need to wait until university to start building.</h2>
-          <p class="section-lead">
-            A grounded perspective shaped by two countries, analytical rigor in mathematics, and a drive to ship software that solves real human problems.
+        <div class="section-header fade-in">
+          <h2 class="section-title">Contact</h2>
+        </div>
+
+        <div class="contact-grid fade-in">
+          <p class="contact-copy">
+            Always happy to connect with fellow students, engineers, educators, and builders working on AI, developer tools, education, or accessibility.
           </p>
-        </div>
 
-        <div class="about-grid">
-          <div class="about-editorial glass glass-interactive reveal">
-            <p>
-              I am a <strong>Grade 8 student at Adani International School in Ahmedabad</strong>, deeply curious about artificial intelligence, software engineering, entrepreneurship, mathematics, and the architecture of complex systems.
-            </p>
-            <p>
-              Having <strong>lived and studied in both Germany and India</strong>, I grew up bilingual in English and German and developed an early appreciation for engineering precision, structured problem-solving, and cross-cultural thinking.
-            </p>
-            <p>
-              Whether designing an AI study workspace for classmates, exploring gesture-based human-computer interaction, or building assistive communication technology, I care equally about <strong>how software is engineered underneath and how effortlessly it feels to use</strong>.
-            </p>
-          </div>
-
-          <div class="about-pillars">
-            <article class="pillar-card glass glass-interactive reveal reveal-delay-1">
-              <span class="kicker">Perspective</span>
-              <h3>Germany &amp; India</h3>
-              <p>Bilingual in English and German, uniting structured engineering foundations with India's fast-moving builder culture.</p>
-            </article>
-
-            <article class="pillar-card glass glass-interactive reveal reveal-delay-2">
-              <span class="kicker">Craft</span>
-              <h3>Systems &amp; Interfaces</h3>
-              <p>Exploring everything from AI workflows, operating systems, and computer architecture to calm, tactile Liquid Glass interfaces.</p>
-            </article>
-
-            <article class="pillar-card glass glass-interactive reveal reveal-delay-3">
-              <span class="kicker">Execution</span>
-              <h3>Products Over Prototypes</h3>
-              <p>Distinguishing long-term technical ambitions from what is built, piloted, and shipped today.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="container"><div class="section-divider"></div></div>
-
-    <!-- ========================================================================
-         PROJECTS & VENTURES
-         ======================================================================== -->
-    <section id="ventures" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">02 / Projects &amp; Ventures</span>
-          <h2 class="section-title">Ideas engineered into products.</h2>
-          <p class="section-lead">
-            From live student productivity tools and assistive communication systems to long-term developer ecosystems.
-          </p>
-        </div>
-
-        <div class="ventures-grid">
-          <!-- THE 1 -->
-          <article class="project-card featured project-the1 glass glass-interactive reveal">
-            <div>
-              <div class="project-visual">
-                <div class="project-visual-top">
-                  <div class="project-icon" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M8 7l4-4 4 4"/><rect x="5" y="14" width="14" height="7" rx="2"/></svg>
-                  </div>
-                  <span class="project-status">Live Product</span>
-                </div>
-                <div class="project-visual-caption">
-                  <span>STUDENT PRODUCTIVITY &amp; AI WORKSPACE</span>
-                  <span>the-1.app</span>
-                </div>
-              </div>
-
-              <div class="project-body" style="margin-top: 22px;">
-                <h3>THE 1</h3>
-                <p>
-                  An AI-powered student workspace built to unify the fragmented tools students rely on every day—bringing AI tutoring, structured notes, homework tracking, timetables, revision tools, quizzes, and presentations into one cohesive environment.
-                </p>
-                <ul class="project-points">
-                  <li><strong>End-to-End Execution:</strong> Built across product architecture, interface UX, school pilot testing, and product launches.</li>
-                  <li><strong>Unified Workflow:</strong> Designed to reduce tool-switching and help students study with focus and clarity.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="project-footer">
-              <div class="tech-row">
-                <span class="tech-chip">AI Tutoring</span>
-                <span class="tech-chip">EdTech</span>
-                <span class="tech-chip">Product UX</span>
-              </div>
-              <a href="https://the-1.app" target="_blank" rel="noreferrer" class="project-link">
-                Visit the-1.app <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- KerniqOS -->
-          <article class="project-card featured project-kerniq glass glass-interactive reveal reveal-delay-1">
-            <div>
-              <div class="project-visual">
-                <div class="project-visual-top">
-                  <div class="project-icon" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M8 21h8"/><path d="M12 18v3"/><path d="M8 10l2 2-2 2"/><path d="M13 14h3"/></svg>
-                  </div>
-                  <span class="project-status">Active Development</span>
-                </div>
-                <div class="project-visual-caption">
-                  <span>AI CREATION &amp; LAUNCH ECOSYSTEM</span>
-                  <span>PRIMARY VENTURE</span>
-                </div>
-              </div>
-
-              <div class="project-body" style="margin-top: 22px;">
-                <h3>KerniqOS</h3>
-                <p>
-                  My primary long-term technology venture and AI-powered technology creation and launch ecosystem—focused on rethinking how people interact with devices, build software, and ship ideas.
-                </p>
-                <ul class="project-points">
-                  <li><strong>Current Focus:</strong> A polished cross-platform developer desktop application featuring intelligent, device-aware environments.</li>
-                  <li><strong>Long-Term Vision:</strong> Gesture-based human-computer interaction (HCI) and a proprietary Linux-based operating system.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="project-footer">
-              <div class="tech-row">
-                <span class="tech-chip">Developer Ecosystem</span>
-                <span class="tech-chip">Gesture HCI</span>
-                <span class="tech-chip">Linux OS Vision</span>
-              </div>
-              <span class="project-link" style="opacity: 0.78; cursor: default;">Primary Venture</span>
-            </div>
-          </article>
-
-          <!-- Aarambh Gaze -->
-          <article class="project-card project-aarambh glass glass-interactive reveal">
-            <div>
-              <div class="project-visual">
-                <div class="project-visual-top">
-                  <div class="project-icon" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3"/></svg>
-                  </div>
-                  <span class="project-status">Accessibility Tech</span>
-                </div>
-                <div class="project-visual-caption">
-                  <span>ASSISTIVE COMMUNICATION</span>
-                  <span>EYE &amp; HEAD TRACKING</span>
-                </div>
-              </div>
-
-              <div class="project-body" style="margin-top: 22px;">
-                <h3>Aarambh Gaze</h3>
-                <p>
-                  An accessibility-focused eye and head-tracking communication project built to make digital interaction and expression more inclusive for individuals with motor or speech limitations.
-                </p>
-                <ul class="project-points">
-                  <li><strong>Human-Centered Design:</strong> Explores hands-free gaze and head-movement input as an intuitive bridge for everyday communication.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="project-footer">
-              <div class="tech-row">
-                <span class="tech-chip">Accessibility</span>
-                <span class="tech-chip">Eye Tracking</span>
-                <span class="tech-chip">Head Tracking</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- College Chances India -->
-          <article class="project-card project-cci glass glass-interactive reveal reveal-delay-1">
-            <div>
-              <div class="project-visual">
-                <div class="project-visual-top">
-                  <div class="project-icon" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.6 2.7 3 6 3s6-1.4 6-3v-5"/></svg>
-                  </div>
-                  <span class="project-status">Education Platform</span>
-                </div>
-                <div class="project-visual-caption">
-                  <span>ACADEMIC DISCOVERY</span>
-                  <span>PROJECT</span>
-                </div>
-              </div>
-
-              <div class="project-body" style="margin-top: 22px;">
-                <h3>College Chances India (CCI)</h3>
-                <p>
-                  An AI-powered platform helping students discover universities and navigate academic pathways independently—reducing reliance on expensive admissions consultancies.
-                </p>
-                <ul class="project-points">
-                  <li><strong>Accessible Guidance:</strong> Built to make transparent university exploration available to a wider student community.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="project-footer">
-              <div class="tech-row">
-                <span class="tech-chip">AI Guidance</span>
-                <span class="tech-chip">Higher Education</span>
-                <span class="tech-chip">India</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="container"><div class="section-divider"></div></div>
-
-    <!-- ========================================================================
-         ACHIEVEMENTS
-         ======================================================================== -->
-    <section id="achievements" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">03 / Achievements</span>
-          <h2 class="section-title">Analytical rigor &amp; academic honours.</h2>
-          <p class="section-lead">
-            Recognitions across mathematics, scientific reasoning, and international academic foundations.
-          </p>
-        </div>
-
-        <div class="achievements-grid">
-          <article class="award-card glass glass-interactive reveal">
-            <div>
-              <div class="award-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
-              </div>
-              <div style="margin-top: 18px;">
-                <div class="award-metric gradient-text">Gold</div>
-                <h3 class="award-title">SOF Mathematics Medal of Excellence</h3>
-                <p class="award-desc">Awarded the Gold Medal of Excellence in the Science Olympiad Foundation Mathematics Olympiad.</p>
-              </div>
-            </div>
-            <div class="award-meta">Mathematics Olympiad</div>
-          </article>
-
-          <article class="award-card glass glass-interactive reveal reveal-delay-1">
-            <div>
-              <div class="award-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
-              </div>
-              <div style="margin-top: 18px;">
-                <div class="award-metric gradient-text">98th %ile</div>
-                <h3 class="award-title">ASSET Mathematics — Gold</h3>
-                <p class="award-desc">Achieved Gold distinction in the 98th percentile for conceptual mathematical problem-solving.</p>
-              </div>
-            </div>
-            <div class="award-meta">ASSET Assessment · Gold</div>
-          </article>
-
-          <article class="award-card glass glass-interactive reveal reveal-delay-2">
-            <div>
-              <div class="award-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6.5L4.5 19A2 2 0 006.2 22h11.6a2 2 0 001.7-3L14 9.5V3"/></svg>
-              </div>
-              <div style="margin-top: 18px;">
-                <div class="award-metric gradient-text">93rd %ile</div>
-                <h3 class="award-title">ASSET Science — Silver</h3>
-                <p class="award-desc">Earned Silver distinction in the 93rd percentile for analytical and scientific reasoning.</p>
-              </div>
-            </div>
-            <div class="award-meta">ASSET Assessment · Silver</div>
-          </article>
-
-          <article class="award-card glass glass-interactive reveal reveal-delay-3">
-            <div>
-              <div class="award-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-              </div>
-              <div style="margin-top: 18px;">
-                <div class="award-metric gradient-text">EN / DE</div>
-                <h3 class="award-title">Bilingual Fluency</h3>
-                <p class="award-desc">Fluent in English and German through international schooling across Germany and India.</p>
-              </div>
-            </div>
-            <div class="award-meta">International Foundation</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="container"><div class="section-divider"></div></div>
-
-    <!-- ========================================================================
-         EXPERIENCE & LEADERSHIP
-         ======================================================================== -->
-    <section id="experience" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">04 / Experience &amp; Leadership</span>
-          <h2 class="section-title">Leading beyond the screen.</h2>
-          <p class="section-lead">
-            School governance, international student committees, and hands-on product initiatives.
-          </p>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item glass glass-interactive reveal">
-            <span class="timeline-node" aria-hidden="true"></span>
-            <div>
-              <div class="timeline-period">2026 — 2027</div>
-              <div class="timeline-org">Adani International School</div>
-            </div>
-            <div class="timeline-content">
-              <h3>Student Council &amp; Culture and Events Team</h3>
-              <p>Representing the student body and collaborating across the Culture and Events team to organise school-wide initiatives, creative programming, and active student engagement.</p>
-            </div>
-          </article>
-
-          <article class="timeline-item glass glass-interactive reveal">
-            <span class="timeline-node" aria-hidden="true"></span>
-            <div>
-              <div class="timeline-period">2026 — 2027</div>
-              <div class="timeline-org">Round Square</div>
-            </div>
-            <div class="timeline-content">
-              <h3>Round Square Student Committee</h3>
-              <p>Contributing to internationalism, leadership, and community-driven school initiatives as a member of the Round Square Student Committee.</p>
-            </div>
-          </article>
-
-          <article class="timeline-item glass glass-interactive reveal">
-            <span class="timeline-node" aria-hidden="true"></span>
-            <div>
-              <div class="timeline-period">Active Venture</div>
-              <div class="timeline-org">KerniqOS</div>
-            </div>
-            <div class="timeline-content">
-              <h3>Founder &amp; Systems Developer</h3>
-              <p>Directing product design and software engineering for KerniqOS—building a cross-platform developer desktop environment while researching gesture-based HCI and a long-term Linux-based operating system.</p>
-            </div>
-          </article>
-
-          <article class="timeline-item glass glass-interactive reveal">
-            <span class="timeline-node" aria-hidden="true"></span>
-            <div>
-              <div class="timeline-period">Live Product &amp; Pilot</div>
-              <div class="timeline-org">THE 1 (the-1.app)</div>
-            </div>
-            <div class="timeline-content">
-              <h3>Creator, Product Architect &amp; School Pilot Lead</h3>
-              <p>Architected, designed, and launched THE 1—leading user experience decisions and coordinating a school pilot to refine an AI-powered workspace with real student feedback.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="container"><div class="section-divider"></div></div>
-
-    <!-- ========================================================================
-         EDUCATION
-         ======================================================================== -->
-    <section id="education" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">05 / Education</span>
-          <h2 class="section-title">Two education systems, one global outlook.</h2>
-          <p class="section-lead">
-            Combining structured European academic foundations with an international school environment in Ahmedabad.
-          </p>
-        </div>
-
-        <div class="edu-grid">
-          <article class="edu-card glass glass-interactive reveal">
-            <div>
-              <div class="edu-top">
-                <div>
-                  <div class="edu-location">Ahmedabad, India</div>
-                  <h3>Adani International School</h3>
-                </div>
-                <span class="edu-pill">Grade 8 · Current</span>
-              </div>
-              <p style="margin-top: 16px;">
-                Pursuing an international curriculum while actively participating in the Student Council, Culture and Events team, and Round Square Student Committee—balancing strong performance in mathematics and science with independent software engineering.
-              </p>
-            </div>
-            <div class="edu-highlights">
-              <span class="tag-pill">Mathematics &amp; Science</span>
-              <span class="tag-pill">Student Council</span>
-              <span class="tag-pill">Round Square</span>
-              <span class="tag-pill">THE 1 School Pilot</span>
-            </div>
-          </article>
-
-          <article class="edu-card glass glass-interactive reveal reveal-delay-1">
-            <div>
-              <div class="edu-top">
-                <div>
-                  <div class="edu-location">Germany</div>
-                  <h3>International Early Education</h3>
-                </div>
-                <span class="edu-pill">Foundational Years</span>
-              </div>
-              <p style="margin-top: 16px;">
-                Living and studying in Germany shaped an early appreciation for engineering precision, disciplined problem-solving, and learning across cultures—establishing fluency in both English and German.
-              </p>
-            </div>
-            <div class="edu-highlights">
-              <span class="tag-pill">German &amp; English Bilingual</span>
-              <span class="tag-pill">Systems Thinking</span>
-              <span class="tag-pill">Cross-Cultural Perspective</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="container"><div class="section-divider"></div></div>
-
-    <!-- ========================================================================
-         EXPERIMENTS, RESEARCH & THE INTERACTIVE LABORATORY
-         ======================================================================== -->
-    <section id="laboratory" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">06 / Experiments, Research &amp; Lab</span>
-          <h2 class="section-title">Build to understand.</h2>
-          <p class="section-lead">
-            Technical explorations, core engineering principles, and six interactive browser-native playgrounds covering Liquid Glass optics, Transformer attention, aerodynamics, operating systems, physics, and the Kerniq CLI.
-          </p>
-        </div>
-
-        <!-- Principles & Focus Areas -->
-        <div class="research-strip">
-          <article class="research-card glass reveal">
-            <span class="eyebrow" style="margin-bottom: 8px;">Engineering Philosophy</span>
-            <h3>How I approach technology</h3>
-            <ul class="principle-list">
-              <li><strong>Curiosity over convention:</strong> Dissect how complex systems actually work beneath the surface.</li>
-              <li><strong>Thoughtful craft:</strong> Care equally about under-the-hood architecture and how software feels to use.</li>
-              <li><strong>Ambitious yet practical:</strong> Explore bold long-term ideas while shipping real, useful work today.</li>
-            </ul>
-          </article>
-
-          <article class="research-card glass reveal reveal-delay-1">
-            <span class="eyebrow" style="margin-bottom: 8px;">Active Explorations</span>
-            <h3>Current Research &amp; Focus Areas</h3>
-            <p style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.65;">
-              Ongoing technical study and hands-on experimentation across systems software, applied AI, and physical simulations.
-            </p>
-            <div class="topic-cloud">
-              <span class="topic-chip">Operating Systems</span>
-              <span class="topic-chip">AI-Assisted Development</span>
-              <span class="topic-chip">Liquid Glass UI</span>
-              <span class="topic-chip">Gesture HCI</span>
-              <span class="topic-chip">Aerospace</span>
-              <span class="topic-chip">Computer Architecture</span>
-            </div>
-          </article>
-        </div>
-
-        <!-- Interactive Laboratory -->
-        <div class="lab-shell glass reveal">
-          <div class="lab-tabs" role="tablist" aria-label="Interactive laboratory experiments">
-            <button class="lab-tab active" role="tab" aria-selected="true" data-lab="glass">01 · Liquid Glass</button>
-            <button class="lab-tab" role="tab" aria-selected="false" data-lab="ai">02 · AI Attention</button>
-            <button class="lab-tab" role="tab" aria-selected="false" data-lab="aero">03 · Aerospace</button>
-            <button class="lab-tab" role="tab" aria-selected="false" data-lab="os">04 · OS &amp; Network</button>
-            <button class="lab-tab" role="tab" aria-selected="false" data-lab="physics">05 · Physics Field</button>
-            <button class="lab-tab" role="tab" aria-selected="false" data-lab="terminal">06 · Kerniq Shell</button>
-          </div>
-
-          <!-- LAB 01: LIQUID GLASS OPTICS -->
-          <div class="lab-panel active" id="lab-glass" role="tabpanel">
-            <div class="lab-split">
-              <div>
-                <h3 class="lab-heading">Liquid Glass Material Inspector</h3>
-                <p class="lab-sub">Tune backdrop blur, surface translucency, specular border angle, saturation, and elevation in real time.</p>
-                <div class="control-group"><label><span>Backdrop Blur</span><span id="valBlur">24px</span></label><input type="range" id="ctrlBlur" min="0" max="48" value="24" /></div>
-                <div class="control-group"><label><span>Surface Opacity</span><span id="valOpacity">0.12</span></label><input type="range" id="ctrlOpacity" min="0.02" max="0.45" step="0.01" value="0.12" /></div>
-                <div class="control-group"><label><span>Border Specular</span><span id="valBorder">0.26</span></label><input type="range" id="ctrlBorder" min="0.05" max="0.75" step="0.02" value="0.26" /></div>
-                <div class="control-group"><label><span>Light Angle</span><span id="valAngle">145°</span></label><input type="range" id="ctrlAngle" min="0" max="360" value="145" /></div>
-                <div class="control-group"><label><span>Backdrop Saturation</span><span id="valSat">165%</span></label><input type="range" id="ctrlSat" min="100" max="260" value="165" /></div>
-                <div class="control-group"><label><span>Shadow Elevation</span><span id="valDepth">28px</span></label><input type="range" id="ctrlDepth" min="0" max="60" value="28" /></div>
-                <button class="icon-pill mono" id="copyGlassCssBtn" style="margin-top: 8px;">Copy Generated CSS</button>
-              </div>
-              <div class="glass-stage">
-                <div class="stage-orb" style="width: 180px; height: 180px; background: radial-gradient(circle, #38bdf8, transparent 70%); top: 18px; left: 26px;"></div>
-                <div class="stage-orb" style="width: 220px; height: 220px; background: radial-gradient(circle, #818cf8, transparent 70%); bottom: -30px; right: 16px;"></div>
-                <div class="stage-orb" style="width: 140px; height: 140px; background: radial-gradient(circle, #22d3ee, transparent 70%); top: 130px; right: 130px;"></div>
-                <div id="live-glass-card">
-                  <div style="font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.12em; color: #7dd3fc; margin-bottom: 10px;">LIQUID GLASS SURFACE</div>
-                  <div style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 8px;">Optical Depth</div>
-                  <p style="font-size: 0.85rem; line-height: 1.55; color: rgba(248, 250, 252, 0.86);">Balanced refraction, crisp rim specular highlights, and layered atmospheric contrast.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- LAB 02: AI SELF-ATTENTION -->
-          <div class="lab-panel" id="lab-ai" role="tabpanel">
-            <h3 class="lab-heading">Transformer Self-Attention Explorer</h3>
-            <p class="lab-sub">Select any token below to inspect how contextual self-attention distributes weight across related concepts in the sentence.</p>
-            <div class="token-row" id="aiTokens"></div>
-            <div class="attention-box">
-              <div id="aiExplain" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--arctic); margin-bottom: 14px;"></div>
-              <div id="aiBars" style="display: grid; gap: 10px;"></div>
-            </div>
-          </div>
-
-          <!-- LAB 03: AEROSPACE WIND TUNNEL -->
-          <div class="lab-panel" id="lab-aero" role="tabpanel">
-            <div class="lab-split">
-              <div>
-                <h3 class="lab-heading">Airfoil &amp; Forces of Flight</h3>
-                <p class="lab-sub">Adjust Angle of Attack (&alpha;) and Airspeed to observe simplified streamline deflection, lift-to-drag balance, and stall onset.</p>
-                <div class="control-group"><label><span>Angle of Attack (&alpha;)</span><span id="valAoA">6°</span></label><input type="range" id="ctrlAoA" min="-4" max="20" value="6" /></div>
-                <div class="control-group"><label><span>Airspeed (Knots)</span><span id="valSpeed">180 kt</span></label><input type="range" id="ctrlSpeed" min="80" max="320" value="180" /></div>
-                <div class="readout-box" id="aeroReadout">LIFT: 0.68 · DRAG: 0.14 · STATUS: STEADY CLIMB</div>
-              </div>
-              <canvas id="aeroCanvas" class="sim-canvas" aria-label="Airfoil airflow simulation"></canvas>
-            </div>
-          </div>
-
-          <!-- LAB 04: OS KERNEL & NETWORK FLOW -->
-          <div class="lab-panel" id="lab-os" role="tabpanel">
-            <div class="sim-toolbar">
-              <div>
-                <h3 class="lab-heading" style="margin-bottom: 4px;">OS Kernel &amp; TCP/IP Flow Visualizer</h3>
-                <p class="lab-sub" style="margin-bottom: 0;">Dispatch a system call or network packet through user space, kernel subsystems, and hardware transport.</p>
-              </div>
-              <div class="seg-group">
-                <button class="seg-btn active" id="osTriggerBtn">Dispatch Syscall</button>
-                <button class="seg-btn" id="netTriggerBtn">Send TCP Packet</button>
-              </div>
-            </div>
-            <canvas id="osCanvas" class="sim-canvas" aria-label="Operating system and network packet visualizer"></canvas>
-          </div>
-
-          <!-- LAB 05: INTERACTIVE PHYSICS FIELD -->
-          <div class="lab-panel" id="lab-physics" role="tabpanel">
-            <div class="sim-toolbar">
-              <div>
-                <h3 class="lab-heading" style="margin-bottom: 4px;">Interactive Particle Field</h3>
-                <p class="lab-sub" style="margin-bottom: 0;">Move your cursor or touch across the field to apply gravitational attraction, repulsion, or orbital vortex forces.</p>
-              </div>
-              <div class="seg-group">
-                <button class="seg-btn active" data-force="attract">Attract</button>
-                <button class="seg-btn" data-force="repel">Repel</button>
-                <button class="seg-btn" data-force="vortex">Vortex</button>
-              </div>
-            </div>
-            <canvas id="physicsCanvas" class="sim-canvas" aria-label="Interactive particle physics field"></canvas>
-          </div>
-
-          <!-- LAB 06: KERNIQ SHELL -->
-          <div class="lab-panel" id="lab-terminal" role="tabpanel">
-            <h3 class="lab-heading">Kerniq Interactive Shell</h3>
-            <p class="lab-sub">Inspect projects, academic achievements, leadership roles, or switch appearance via command line.</p>
-            <div class="term-window">
-              <div class="term-chrome">
-                <div class="term-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                <span>samar@kerniq — zsh</span>
-                <span>UTF-8</span>
-              </div>
-              <div class="term-body">
-                <div class="term-output" id="termOutput"></div>
-                <div class="term-input-row">
-                  <span style="color: #7dd3fc;">samar@kerniq:~$</span>
-                  <input type="text" id="termInput" class="term-input" autocomplete="off" spellcheck="false" aria-label="Terminal command input" placeholder="Type 'help' and press Enter..." />
-                </div>
-                <div class="term-chips">
-                  <button class="term-chip" data-cmd="help">help</button>
-                  <button class="term-chip" data-cmd="whoami">whoami</button>
-                  <button class="term-chip" data-cmd="ls">ls</button>
-                  <button class="term-chip" data-cmd="cat kerniqos.txt">cat kerniqos.txt</button>
-                  <button class="term-chip" data-cmd="cat aarambh.txt">cat aarambh.txt</button>
-                  <button class="term-chip" data-cmd="achievements">achievements</button>
-                  <button class="term-chip" data-cmd="neofetch">neofetch</button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="container"><div class="section-divider"></div></div>
-
-    <!-- ========================================================================
-         CONTACT SECTION
-         ======================================================================== -->
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="contact-panel glass reveal">
-          <div>
-            <span class="eyebrow">07 / Connect</span>
-            <h2 class="section-title" style="margin-bottom: 14px;">Always open to thoughtful conversations.</h2>
-            <p class="section-lead">
-              Exploring ideas across AI, developer tools, accessibility, student technology, and engineering. Follow my work on GitHub or explore THE 1 directly.
-            </p>
-          </div>
-
-          <div class="contact-links">
-            <a href="https://github.com/samar-agshikar" target="_blank" rel="noreferrer" class="contact-tile">
-              <div>
-                <span class="meta">CODE &amp; OPEN WORK</span>
-                <span class="label">github.com/samar-agshikar</span>
-              </div>
-              <span aria-hidden="true">&nearr;</span>
+          <div class="link-rows">
+            <a href="https://linkedin.com/in/samar-agshikar" target="_blank" rel="noreferrer" class="link-row">
+              <span class="mono">LinkedIn</span>
+              <span>linkedin.com/in/samar-agshikar &nearr;</span>
             </a>
 
-            <a href="https://the-1.app" target="_blank" rel="noreferrer" class="contact-tile">
-              <div>
-                <span class="meta">LIVE EDTECH PRODUCT</span>
-                <span class="label">the-1.app</span>
-              </div>
-              <span aria-hidden="true">&nearr;</span>
+            <a href="https://github.com/samar-agshikar" target="_blank" rel="noreferrer" class="link-row">
+              <span class="mono">GitHub</span>
+              <span>github.com/samar-agshikar &nearr;</span>
             </a>
 
-            <button class="contact-tile" id="copyUrlBtn" type="button" style="text-align: left;">
-              <div>
-                <span class="meta">PERSONAL WEBSITE</span>
-                <span class="label">samar-agshikar.github.io</span>
-              </div>
-              <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--arctic);">COPY</span>
+            <a href="https://the-1.app" target="_blank" rel="noreferrer" class="link-row">
+              <span class="mono">THE 1</span>
+              <span>the-1.app &nearr;</span>
+            </a>
+
+            <button type="button" class="link-row" id="copyEmailBtn" style="width: 100%; text-align: left;">
+              <span class="mono">Email</span>
+              <span>info@the-1.app (Copy)</span>
             </button>
           </div>
         </div>
@@ -2722,804 +1298,120 @@
     </section>
   </main>
 
-  <!-- Minimal Liquid Glass Footer -->
   <footer>
     <div class="container footer-inner">
-      <div>&copy; <span id="year"></span> Samar Agshikar &middot; Ahmedabad, India</div>
+      <div>&copy; <span id="year"></span> Samar Agshikar · Ahmedabad, India</div>
       <div class="footer-links">
-        <a href="#about">About</a>
-        <a href="#ventures">Projects</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#laboratory">Lab</a>
-        <a href="https://github.com/samar-agshikar" target="_blank" rel="noreferrer">GitHub &nearr;</a>
-        <a href="https://the-1.app" target="_blank" rel="noreferrer">THE 1 &nearr;</a>
+        <a href="https://linkedin.com/in/samar-agshikar" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/samar-agshikar" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://the-1.app" target="_blank" rel="noreferrer">THE 1</a>
+        <a href="#top">Back to top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <!-- Command Palette (⌘K) -->
-  <div class="cmd-backdrop" id="cmdBackdrop" role="dialog" aria-modal="true" aria-label="Command Palette">
-    <div class="cmd-modal">
-      <div class="cmd-input-wrap">
-        <span style="font-family: var(--font-mono); color: var(--arctic);">&gt;</span>
-        <input type="text" id="cmdInput" class="cmd-input" placeholder="Jump to section, open a lab, or toggle appearance..." autocomplete="off" />
-        <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-tertiary);">ESC</span>
-      </div>
-      <div class="cmd-list" id="cmdList"></div>
-    </div>
-  </div>
-
-  <!-- Toast -->
-  <div class="toast glass" id="toast" role="status" aria-live="polite"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
     (() => {
       "use strict";
 
-      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       document.getElementById("year").textContent = String(new Date().getFullYear());
 
-      /* ======================================================================
-         1. TOAST & APPEARANCE (MIDNIGHT GLASS / FROST LIGHT)
-         ====================================================================== */
-      const toastEl = document.getElementById("toast");
-      let toastTimer = null;
-      function showToast(message) {
-        toastEl.textContent = message;
-        toastEl.classList.add("show");
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2300);
+      // Theme toggle (light paper default, clean graphite dark mode)
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+      const moonSvg = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      const sunSvg = '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+
+      function applyTheme(theme) {
+        const mode = theme === "dark" ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", mode);
+        localStorage.setItem("samar-theme", mode);
+        themeIcon.innerHTML = mode === "dark" ? sunSvg : moonSvg;
+        if (metaTheme) metaTheme.setAttribute("content", mode === "dark" ? "#111214" : "#faf9f6");
       }
 
-      const appearanceToggle = document.getElementById("appearanceToggle");
-      const appearanceIcon = document.getElementById("appearanceIcon");
-      function setAppearance(mode) {
-        const next = mode === "light" ? "light" : "dark";
-        document.documentElement.setAttribute("data-appearance", next);
-        localStorage.setItem("samar-appearance", next);
-        appearanceIcon.textContent = next === "dark" ? "◐" : "☀";
-        const metaTheme = document.querySelector('meta[name="theme-color"]');
-        if (metaTheme) metaTheme.setAttribute("content", next === "dark" ? "#050811" : "#f2f5fb");
+      const savedTheme = localStorage.getItem("samar-theme");
+      if (savedTheme) {
+        applyTheme(savedTheme);
+      } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        applyTheme("dark");
+      } else {
+        applyTheme("light");
       }
-      setAppearance(localStorage.getItem("samar-appearance") || "dark");
-      appearanceToggle.addEventListener("click", () => {
-        const current = document.documentElement.getAttribute("data-appearance");
-        const next = current === "dark" ? "light" : "dark";
-        setAppearance(next);
-        showToast(next === "dark" ? "Midnight Glass appearance" : "Frost Light appearance");
+
+      themeToggle.addEventListener("click", () => {
+        const current = document.documentElement.getAttribute("data-theme");
+        applyTheme(current === "dark" ? "light" : "dark");
       });
 
-      /* ======================================================================
-         2. SPECULAR POINTER GLOW ON LIQUID GLASS CARDS
-         ====================================================================== */
-      if (!prefersReducedMotion) {
-        document.querySelectorAll(".glass-interactive").forEach((card) => {
-          card.addEventListener("pointermove", (e) => {
-            const r = card.getBoundingClientRect();
-            card.style.setProperty("--mx", `${e.clientX - r.left}px`);
-            card.style.setProperty("--my", `${e.clientY - r.top}px`);
-          });
+      // Mobile menu
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileNav = document.getElementById("mobileNav");
+
+      menuBtn.addEventListener("click", () => {
+        const open = mobileNav.classList.toggle("open");
+        menuBtn.setAttribute("aria-expanded", String(open));
+      });
+
+      mobileNav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileNav.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
         });
-      }
+      });
 
-      /* ======================================================================
-         3. SCROLL PROGRESS, REVEALS, ACTIVE NAV & MOBILE DRAWER
-         ====================================================================== */
-      const progressBar = document.getElementById("scroll-progress");
-      window.addEventListener("scroll", () => {
-        const max = document.documentElement.scrollHeight - window.innerHeight;
-        progressBar.style.width = `${max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0}%`;
-      }, { passive: true });
-
-      const revealObserver = new IntersectionObserver((entries) => {
+      // Subtle scroll fade-in
+      const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("visible");
-            revealObserver.unobserve(entry.target);
+            observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12 });
-      document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+      }, { threshold: 0.08 });
 
-      // Active navigation indicator
-      const navLinks = Array.from(document.querySelectorAll("#navLinks a"));
+      document.querySelectorAll(".fade-in").forEach((el) => observer.observe(el));
+
+      // Active navigation state
+      const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
       const sections = navLinks
         .map((a) => document.querySelector(a.getAttribute("href")))
         .filter(Boolean);
 
-      const navObserver = new IntersectionObserver((entries) => {
+      const sectionObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            const id = `#${entry.target.id}`;
-            navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === id));
+            const href = `#${entry.target.id}`;
+            navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === href));
           }
         });
-      }, { rootMargin: "-35% 0px -55% 0px" });
-      sections.forEach((s) => navObserver.observe(s));
+      }, { rootMargin: "-30% 0px -60% 0px" });
 
-      // Mobile drawer
-      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
-      const mobileDrawer = document.getElementById("mobileDrawer");
-      function closeDrawer() {
-        mobileDrawer.classList.remove("open");
-        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      sections.forEach((s) => sectionObserver.observe(s));
+
+      // Copy email with brief toast
+      const toast = document.getElementById("toast");
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
       }
-      mobileMenuBtn.addEventListener("click", () => {
-        const isOpen = mobileDrawer.classList.toggle("open");
-        mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
-      });
-      mobileDrawer.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeDrawer));
 
-      // Copy URL
-      document.getElementById("copyUrlBtn").addEventListener("click", async () => {
-        const url = "https://samar-agshikar.github.io";
+      document.getElementById("copyEmailBtn").addEventListener("click", async () => {
         try {
-          await navigator.clipboard.writeText(url);
-          showToast("Copied samar-agshikar.github.io");
+          await navigator.clipboard.writeText("info@the-1.app");
+          showToast("Copied info@the-1.app");
         } catch (_) {
-          showToast(url);
+          window.location.href = "mailto:info@the-1.app";
         }
       });
-
-      /* ======================================================================
-         4. COMMAND PALETTE (⌘K / Ctrl+K)
-         ====================================================================== */
-      const cmdBackdrop = document.getElementById("cmdBackdrop");
-      const cmdInput = document.getElementById("cmdInput");
-      const cmdList = document.getElementById("cmdList");
-
-      const scrollToId = (id) => document.getElementById(id)?.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth" });
-      function openLabTab(name) {
-        scrollToId("laboratory");
-        const tab = document.querySelector(`.lab-tab[data-lab="${name}"]`);
-        if (tab) tab.click();
-      }
-
-      const commands = [
-        { label: "Jump to About", meta: "SECTION", action: () => scrollToId("about") },
-        { label: "Jump to Projects & Ventures", meta: "SECTION", action: () => scrollToId("ventures") },
-        { label: "Jump to Achievements", meta: "SECTION", action: () => scrollToId("achievements") },
-        { label: "Jump to Experience & Leadership", meta: "SECTION", action: () => scrollToId("experience") },
-        { label: "Jump to Education", meta: "SECTION", action: () => scrollToId("education") },
-        { label: "Jump to Contact", meta: "SECTION", action: () => scrollToId("contact") },
-        { label: "Open Liquid Glass Inspector", meta: "LAB 01", action: () => openLabTab("glass") },
-        { label: "Open AI Attention Explorer", meta: "LAB 02", action: () => openLabTab("ai") },
-        { label: "Open Aerospace Wind Tunnel", meta: "LAB 03", action: () => openLabTab("aero") },
-        { label: "Open OS & Network Visualizer", meta: "LAB 04", action: () => openLabTab("os") },
-        { label: "Open Physics Particle Field", meta: "LAB 05", action: () => openLabTab("physics") },
-        { label: "Open Kerniq Interactive Shell", meta: "LAB 06", action: () => { openLabTab("terminal"); setTimeout(() => document.getElementById("termInput").focus(), 120); } },
-        { label: "Switch to Midnight Glass (Dark)", meta: "APPEARANCE", action: () => { setAppearance("dark"); showToast("Midnight Glass appearance"); } },
-        { label: "Switch to Frost Light", meta: "APPEARANCE", action: () => { setAppearance("light"); showToast("Frost Light appearance"); } },
-        { label: "Open GitHub Profile", meta: "EXTERNAL", action: () => window.open("https://github.com/samar-agshikar", "_blank", "noreferrer") },
-        { label: "Visit THE 1 (the-1.app)", meta: "EXTERNAL", action: () => window.open("https://the-1.app", "_blank", "noreferrer") }
-      ];
-
-      let cmdIdx = 0;
-      let filteredCmds = [...commands];
-
-      function renderCommands(query = "") {
-        const q = query.trim().toLowerCase();
-        filteredCmds = commands.filter((c) => c.label.toLowerCase().includes(q) || c.meta.toLowerCase().includes(q));
-        cmdIdx = 0;
-        cmdList.innerHTML = "";
-        filteredCmds.forEach((cmd, idx) => {
-          const btn = document.createElement("button");
-          btn.className = `cmd-item${idx === 0 ? " selected" : ""}`;
-          btn.innerHTML = `<span>${cmd.label}</span><span class="meta">${cmd.meta}</span>`;
-          btn.addEventListener("click", () => {
-            closeCmd();
-            cmd.action();
-          });
-          cmdList.appendChild(btn);
-        });
-      }
-
-      function openCmd() {
-        cmdBackdrop.classList.add("open");
-        cmdInput.value = "";
-        renderCommands("");
-        setTimeout(() => cmdInput.focus(), 25);
-      }
-
-      function closeCmd() {
-        cmdBackdrop.classList.remove("open");
-      }
-
-      document.getElementById("openCmdBtn").addEventListener("click", openCmd);
-      cmdBackdrop.addEventListener("click", (e) => { if (e.target === cmdBackdrop) closeCmd(); });
-      cmdInput.addEventListener("input", () => renderCommands(cmdInput.value));
-
-      window.addEventListener("keydown", (e) => {
-        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
-          e.preventDefault();
-          cmdBackdrop.classList.contains("open") ? closeCmd() : openCmd();
-          return;
-        }
-        if (e.key === "Escape") {
-          closeCmd();
-          closeDrawer();
-          return;
-        }
-        if (!cmdBackdrop.classList.contains("open")) return;
-
-        if (e.key === "ArrowDown") {
-          e.preventDefault();
-          cmdIdx = (cmdIdx + 1) % Math.max(1, filteredCmds.length);
-          cmdList.querySelectorAll(".cmd-item").forEach((el, i) => el.classList.toggle("selected", i === cmdIdx));
-        } else if (e.key === "ArrowUp") {
-          e.preventDefault();
-          cmdIdx = (cmdIdx - 1 + filteredCmds.length) % Math.max(1, filteredCmds.length);
-          cmdList.querySelectorAll(".cmd-item").forEach((el, i) => el.classList.toggle("selected", i === cmdIdx));
-        } else if (e.key === "Enter" && filteredCmds[cmdIdx]) {
-          e.preventDefault();
-          const fn = filteredCmds[cmdIdx].action;
-          closeCmd();
-          fn();
-        }
-      });
-
-      /* ======================================================================
-         5. LABORATORY TAB CONTROLLER & VIEWPORT GATING
-         ====================================================================== */
-      let activeLab = "glass";
-      let labInView = false;
-
-      const labSection = document.getElementById("laboratory");
-      new IntersectionObserver((entries) => {
-        labInView = entries[0].isIntersecting;
-      }, { rootMargin: "120px 0px" }).observe(labSection);
-
-      function setupHiDpiCanvas(canvas) {
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        const rect = canvas.getBoundingClientRect();
-        const w = Math.max(300, Math.round(rect.width));
-        const h = Math.max(220, Math.round(rect.height));
-        if (canvas.width !== w * dpr || canvas.height !== h * dpr) {
-          canvas.width = w * dpr;
-          canvas.height = h * dpr;
-        }
-        const ctx = canvas.getContext("2d");
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        return { ctx, w, h };
-      }
-
-      const labTabs = document.querySelectorAll(".lab-tab");
-      const labPanels = document.querySelectorAll(".lab-panel");
-      labTabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
-          activeLab = tab.dataset.lab;
-          labTabs.forEach((t) => {
-            const on = t === tab;
-            t.classList.toggle("active", on);
-            t.setAttribute("aria-selected", String(on));
-          });
-          labPanels.forEach((p) => p.classList.toggle("active", p.id === `lab-${activeLab}`));
-        });
-      });
-
-      /* ======================================================================
-         6. LAB 01 — LIQUID GLASS MATERIAL INSPECTOR
-         ====================================================================== */
-      const liveCard = document.getElementById("live-glass-card");
-      const ctrlBlur = document.getElementById("ctrlBlur");
-      const ctrlOpacity = document.getElementById("ctrlOpacity");
-      const ctrlBorder = document.getElementById("ctrlBorder");
-      const ctrlAngle = document.getElementById("ctrlAngle");
-      const ctrlSat = document.getElementById("ctrlSat");
-      const ctrlDepth = document.getElementById("ctrlDepth");
-
-      let lastGlassCss = "";
-      function updateGlassLab() {
-        const blur = ctrlBlur.value;
-        const opacity = parseFloat(ctrlOpacity.value);
-        const border = parseFloat(ctrlBorder.value);
-        const angle = ctrlAngle.value;
-        const sat = ctrlSat.value;
-        const depth = ctrlDepth.value;
-
-        document.getElementById("valBlur").textContent = `${blur}px`;
-        document.getElementById("valOpacity").textContent = opacity.toFixed(2);
-        document.getElementById("valBorder").textContent = border.toFixed(2);
-        document.getElementById("valAngle").textContent = `${angle}°`;
-        document.getElementById("valSat").textContent = `${sat}%`;
-        document.getElementById("valDepth").textContent = `${depth}px`;
-
-        const bg = `linear-gradient(${angle}deg, rgba(255, 255, 255, ${(opacity + 0.08).toFixed(2)}), rgba(255, 255, 255, ${opacity.toFixed(2)}))`;
-        const filter = `blur(${blur}px) saturate(${sat}%)`;
-        const shadow = `0 ${depth}px ${Math.round(depth * 2.1)}px rgba(2, 6, 18, 0.45), inset 0 1px 0 rgba(255, 255, 255, ${(border + 0.12).toFixed(2)})`;
-
-        liveCard.style.background = bg;
-        liveCard.style.backdropFilter = filter;
-        liveCard.style.webkitBackdropFilter = filter;
-        liveCard.style.border = `1px solid rgba(255, 255, 255, ${border.toFixed(2)})`;
-        liveCard.style.boxShadow = shadow;
-
-        lastGlassCss = `background: ${bg};\nbackdrop-filter: ${filter};\n-webkit-backdrop-filter: ${filter};\nborder: 1px solid rgba(255, 255, 255, ${border.toFixed(2)});\nbox-shadow: ${shadow};`;
-      }
-
-      [ctrlBlur, ctrlOpacity, ctrlBorder, ctrlAngle, ctrlSat, ctrlDepth].forEach((el) => {
-        el.addEventListener("input", updateGlassLab);
-      });
-      updateGlassLab();
-
-      document.getElementById("copyGlassCssBtn").addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(lastGlassCss);
-          showToast("Copied Liquid Glass CSS");
-        } catch (_) {
-          showToast("CSS ready in inspector");
-        }
-      });
-
-      /* ======================================================================
-         7. LAB 02 — TRANSFORMER SELF-ATTENTION EXPLORER
-         ====================================================================== */
-      const tokens = ["Intelligent", "interfaces", "adapt", "to", "every", "student", "and", "developer"];
-      const attentionMatrix = {
-        0: [0.34, 0.30, 0.14, 0.03, 0.04, 0.07, 0.02, 0.06],
-        1: [0.28, 0.32, 0.18, 0.03, 0.04, 0.06, 0.02, 0.07],
-        2: [0.10, 0.28, 0.24, 0.06, 0.06, 0.13, 0.02, 0.11],
-        3: [0.04, 0.12, 0.30, 0.16, 0.12, 0.14, 0.03, 0.09],
-        4: [0.05, 0.08, 0.10, 0.06, 0.22, 0.26, 0.05, 0.18],
-        5: [0.11, 0.16, 0.14, 0.04, 0.15, 0.26, 0.03, 0.11],
-        6: [0.04, 0.06, 0.08, 0.04, 0.08, 0.30, 0.12, 0.28],
-        7: [0.12, 0.19, 0.14, 0.03, 0.10, 0.13, 0.04, 0.25]
-      };
-
-      const aiTokensEl = document.getElementById("aiTokens");
-      const aiExplainEl = document.getElementById("aiExplain");
-      const aiBarsEl = document.getElementById("aiBars");
-
-      function selectToken(idx) {
-        aiTokensEl.querySelectorAll(".token-chip").forEach((b, i) => b.classList.toggle("selected", i === idx));
-        const weights = attentionMatrix[idx];
-        aiExplainEl.textContent = `QUERY TOKEN: "${tokens[idx]}" — Conceptual attention distribution across context`;
-        aiBarsEl.innerHTML = "";
-        tokens.forEach((tok, i) => {
-          const pct = Math.round(weights[i] * 100);
-          const row = document.createElement("div");
-          row.className = "att-bar-row";
-          row.innerHTML = `
-            <span style="color: var(--text-secondary);">${tok}</span>
-            <div class="att-track"><div class="att-fill" style="width: ${pct}%;"></div></div>
-            <span style="text-align: right; color: var(--arctic);">${pct}%</span>
-          `;
-          aiBarsEl.appendChild(row);
-        });
-      }
-
-      tokens.forEach((tok, idx) => {
-        const btn = document.createElement("button");
-        btn.className = "token-chip";
-        btn.textContent = tok;
-        btn.addEventListener("click", () => selectToken(idx));
-        aiTokensEl.appendChild(btn);
-      });
-      selectToken(1);
-
-      /* ======================================================================
-         8. LAB 03 — AEROSPACE AIRFOIL WIND TUNNEL
-         ====================================================================== */
-      const aeroCanvas = document.getElementById("aeroCanvas");
-      const ctrlAoA = document.getElementById("ctrlAoA");
-      const ctrlSpeed = document.getElementById("ctrlSpeed");
-      const valAoA = document.getElementById("valAoA");
-      const valSpeed = document.getElementById("valSpeed");
-      const aeroReadout = document.getElementById("aeroReadout");
-
-      let aeroPhase = 0;
-      function updateAeroText() {
-        const aoa = Number(ctrlAoA.value);
-        const speed = Number(ctrlSpeed.value);
-        valAoA.textContent = `${aoa}°`;
-        valSpeed.textContent = `${speed} kt`;
-        const stalled = aoa >= 15;
-        const cl = stalled ? Math.max(0.25, 1.45 - (aoa - 14) * 0.18) : Math.max(-0.2, 0.22 + aoa * 0.088);
-        const cd = 0.04 + (aoa * aoa) * 0.0018 + (stalled ? 0.28 : 0);
-        const liftFactor = (cl * (speed / 180) * (speed / 180)).toFixed(2);
-        const dragFactor = (cd * (speed / 180) * (speed / 180)).toFixed(2);
-        const status = stalled ? "STALL WARNING" : aoa > 2 ? "CLIMBING" : aoa < 0 ? "DESCENDING" : "CRUISE";
-        aeroReadout.textContent = `LIFT IDX: ${liftFactor} · DRAG IDX: ${dragFactor} · STATUS: ${status}`;
-      }
-      ctrlAoA.addEventListener("input", updateAeroText);
-      ctrlSpeed.addEventListener("input", updateAeroText);
-      updateAeroText();
-
-      function drawAero() {
-        const { ctx, w, h } = setupHiDpiCanvas(aeroCanvas);
-        const aoa = Number(ctrlAoA.value);
-        const speed = Number(ctrlSpeed.value);
-        const rad = (aoa * Math.PI) / 180;
-        const stalled = aoa >= 15;
-
-        ctx.clearRect(0, 0, w, h);
-
-        // Subtle wind tunnel grid
-        ctx.strokeStyle = "rgba(148, 163, 184, 0.07)";
-        ctx.lineWidth = 1;
-        for (let gx = 40; gx < w; gx += 48) {
-          ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, h); ctx.stroke();
-        }
-        for (let gy = 40; gy < h; gy += 48) {
-          ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(w, gy); ctx.stroke();
-        }
-
-        const cx = w * 0.46;
-        const cy = h * 0.52;
-
-        // Animated airflow streamlines
-        const lines = 11;
-        for (let i = 0; i < lines; i++) {
-          const baseY = (h / (lines + 1)) * (i + 1);
-          const distFromCenter = baseY - cy;
-          ctx.beginPath();
-          ctx.strokeStyle = stalled && Math.abs(distFromCenter) < 60 && distFromCenter < 0
-            ? "rgba(251, 113, 133, 0.65)"
-            : "rgba(125, 211, 252, 0.45)";
-          ctx.lineWidth = 1.4;
-
-          for (let x = 0; x <= w; x += 8) {
-            const dx = x - cx;
-            const influence = Math.exp(-(dx * dx) / 11000) * Math.exp(-(distFromCenter * distFromCenter) / 6500);
-            const deflect = (distFromCenter < 0 ? -24 : 18) * influence + Math.sin(rad) * 32 * influence;
-            const wake = x > cx && stalled && distFromCenter < 12 && distFromCenter > -75
-              ? Math.sin(x * 0.08 - aeroPhase * 2.2 + i) * 14 * Math.min(1, (x - cx) / 120)
-              : Math.sin(x * 0.03 - aeroPhase + i) * 1.6;
-            const y = baseY + deflect + wake;
-            if (x === 0) ctx.moveTo(x, y);
-            else ctx.lineTo(x, y);
-          }
-          ctx.stroke();
-        }
-
-        // Airfoil NACA-inspired profile
-        ctx.save();
-        ctx.translate(cx, cy);
-        ctx.rotate(-rad);
-
-        ctx.beginPath();
-        ctx.moveTo(-78, 0);
-        ctx.bezierCurveTo(-65, -28, 12, -22, 86, 2);
-        ctx.bezierCurveTo(20, 12, -52, 14, -78, 0);
-        ctx.closePath();
-
-        const foilGrad = ctx.createLinearGradient(-78, -24, 86, 14);
-        foilGrad.addColorStop(0, "#e2e8f0");
-        foilGrad.addColorStop(0.5, "#60a5fa");
-        foilGrad.addColorStop(1, "#38bdf8");
-        ctx.fillStyle = foilGrad;
-        ctx.fill();
-        ctx.strokeStyle = "#ffffff";
-        ctx.lineWidth = 1.2;
-        ctx.stroke();
-        ctx.restore();
-
-        // Force vectors (Lift & Drag)
-        const liftLen = Math.max(12, Math.min(105, (aoa + 5) * 4.5 * (speed / 200)));
-        const dragLen = Math.max(16, Math.min(95, (14 + Math.abs(aoa) * 2.6) * (speed / 200)));
-
-        // Lift vector
-        ctx.strokeStyle = stalled ? "#fb7185" : "#22d3ee";
-        ctx.lineWidth = 2.4;
-        ctx.beginPath();
-        ctx.moveTo(cx, cy - 10);
-        ctx.lineTo(cx, cy - 10 - liftLen);
-        ctx.stroke();
-        ctx.fillStyle = stalled ? "#fb7185" : "#22d3ee";
-        ctx.font = "600 11px JetBrains Mono, monospace";
-        ctx.fillText("LIFT", cx + 8, cy - 10 - liftLen + 6);
-
-        // Drag vector
-        ctx.strokeStyle = "#a5b4fc";
-        ctx.beginPath();
-        ctx.moveTo(cx + 20, cy);
-        ctx.lineTo(cx + 20 + dragLen, cy);
-        ctx.stroke();
-        ctx.fillStyle = "#a5b4fc";
-        ctx.fillText("DRAG", cx + 24 + dragLen, cy + 4);
-
-        if (!prefersReducedMotion) aeroPhase += 0.045 * (speed / 150);
-      }
-
-      /* ======================================================================
-         9. LAB 04 — OS KERNEL & TCP/IP PACKET VISUALIZER
-         ====================================================================== */
-      const osCanvas = document.getElementById("osCanvas");
-      const osPulses = [];
-
-      function triggerPulse(kind) {
-        osPulses.push({ kind, t: 0 });
-      }
-      document.getElementById("osTriggerBtn").addEventListener("click", () => {
-        document.getElementById("osTriggerBtn").classList.add("active");
-        document.getElementById("netTriggerBtn").classList.remove("active");
-        triggerPulse("syscall");
-      });
-      document.getElementById("netTriggerBtn").addEventListener("click", () => {
-        document.getElementById("netTriggerBtn").classList.add("active");
-        document.getElementById("osTriggerBtn").classList.remove("active");
-        triggerPulse("packet");
-      });
-      triggerPulse("syscall");
-
-      function drawOS() {
-        const { ctx, w, h } = setupHiDpiCanvas(osCanvas);
-        ctx.clearRect(0, 0, w, h);
-
-        const layers = [
-          { label: "USER SPACE · APP / SHELL", y: h * 0.2, color: "#7dd3fc" },
-          { label: "KERNEL · SCHEDULER & SYSCALL INTERFACE", y: h * 0.5, color: "#60a5fa" },
-          { label: "DRIVERS · NIC / STORAGE / HARDWARE", y: h * 0.8, color: "#a5b4fc" }
-        ];
-
-        const boxW = Math.min(w - 64, 520);
-        const boxX = (w - boxW) / 2;
-
-        // Vertical bus lines
-        ctx.strokeStyle = "rgba(148, 163, 184, 0.24)";
-        ctx.setLineDash([4, 6]);
-        ctx.lineWidth = 1.5;
-        ctx.beginPath();
-        ctx.moveTo(w * 0.36, layers[0].y + 24);
-        ctx.lineTo(w * 0.36, layers[2].y - 24);
-        ctx.moveTo(w * 0.64, layers[0].y + 24);
-        ctx.lineTo(w * 0.64, layers[2].y - 24);
-        ctx.stroke();
-        ctx.setLineDash([]);
-
-        layers.forEach((l) => {
-          ctx.fillStyle = "rgba(255, 255, 255, 0.045)";
-          ctx.strokeStyle = "rgba(255, 255, 255, 0.14)";
-          ctx.lineWidth = 1;
-          ctx.beginPath();
-          ctx.roundRect(boxX, l.y - 24, boxW, 48, 12);
-          ctx.fill();
-          ctx.stroke();
-
-          ctx.fillStyle = l.color;
-          ctx.font = "600 11px JetBrains Mono, monospace";
-          ctx.textAlign = "center";
-          ctx.fillText(l.label, w / 2, l.y + 4);
-        });
-        ctx.textAlign = "start";
-
-        // Animate active pulses
-        for (let i = osPulses.length - 1; i >= 0; i--) {
-          const p = osPulses[i];
-          p.t += 0.012;
-          if (p.t >= 1) {
-            osPulses.splice(i, 1);
-            continue;
-          }
-          const goingDown = p.t < 0.5;
-          const seg = goingDown ? p.t * 2 : (1 - p.t) * 2;
-          const x = p.kind === "syscall" ? w * 0.36 : w * 0.64;
-          const y = layers[0].y + (layers[2].y - layers[0].y) * seg;
-
-          const col = p.kind === "syscall" ? "#22d3ee" : "#a5b4fc";
-          ctx.beginPath();
-          ctx.arc(x, y, 7, 0, Math.PI * 2);
-          ctx.fillStyle = col;
-          ctx.shadowColor = col;
-          ctx.shadowBlur = 16;
-          ctx.fill();
-          ctx.shadowBlur = 0;
-
-          ctx.fillStyle = "#f8fafc";
-          ctx.font = "500 10px JetBrains Mono, monospace";
-          ctx.fillText(p.kind === "syscall" ? (goingDown ? "SYSCALL →" : "← RETURN") : (goingDown ? "TCP TX →" : "← ACK"), x + 14, y + 3);
-        }
-
-        if (osPulses.length === 0 && !prefersReducedMotion) {
-          triggerPulse("syscall");
-        }
-      }
-
-      /* ======================================================================
-         10. LAB 05 — INTERACTIVE PARTICLE PHYSICS FIELD
-         ====================================================================== */
-      const physCanvas = document.getElementById("physicsCanvas");
-      let forceMode = "attract";
-      const pointer = { x: -999, y: -999, active: false };
-
-      document.querySelectorAll("[data-force]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          forceMode = btn.dataset.force;
-          document.querySelectorAll("[data-force]").forEach((b) => b.classList.toggle("active", b === btn));
-        });
-      });
-
-      const particles = Array.from({ length: 85 }, () => ({
-        x: Math.random() * 640,
-        y: Math.random() * 340,
-        vx: (Math.random() - 0.5) * 0.9,
-        vy: (Math.random() - 0.5) * 0.9,
-        r: 1.6 + Math.random() * 2.1
-      }));
-
-      function updatePointer(clientX, clientY) {
-        const rect = physCanvas.getBoundingClientRect();
-        pointer.x = clientX - rect.left;
-        pointer.y = clientY - rect.top;
-        pointer.active = true;
-      }
-      physCanvas.addEventListener("pointermove", (e) => updatePointer(e.clientX, e.clientY));
-      physCanvas.addEventListener("pointerleave", () => { pointer.active = false; });
-
-      function drawPhysics() {
-        const { ctx, w, h } = setupHiDpiCanvas(physCanvas);
-        ctx.clearRect(0, 0, w, h);
-
-        for (let i = 0; i < particles.length; i++) {
-          const p = particles[i];
-          if (pointer.active) {
-            const dx = pointer.x - p.x;
-            const dy = pointer.y - p.y;
-            const distSq = dx * dx + dy * dy + 120;
-            const dist = Math.sqrt(distSq);
-            const force = Math.min(0.65, 160 / distSq);
-            if (forceMode === "attract") {
-              p.vx += (dx / dist) * force;
-              p.vy += (dy / dist) * force;
-            } else if (forceMode === "repel") {
-              p.vx -= (dx / dist) * force * 1.4;
-              p.vy -= (dy / dist) * force * 1.4;
-            } else {
-              p.vx += (-dy / dist) * force * 1.2 + (dx / dist) * force * 0.15;
-              p.vy += (dx / dist) * force * 1.2 + (dy / dist) * force * 0.15;
-            }
-          }
-
-          if (!prefersReducedMotion) {
-            p.x += p.vx;
-            p.y += p.vy;
-            p.vx *= 0.985;
-            p.vy *= 0.985;
-          }
-
-          if (p.x < 0) { p.x = 0; p.vx *= -0.8; }
-          if (p.x > w) { p.x = w; p.vx *= -0.8; }
-          if (p.y < 0) { p.y = 0; p.vy *= -0.8; }
-          if (p.y > h) { p.y = h; p.vy *= -0.8; }
-
-          // Connect nearby particles
-          for (let j = i + 1; j < particles.length; j++) {
-            const q = particles[j];
-            const ddx = p.x - q.x;
-            const ddy = p.y - q.y;
-            const d2 = ddx * ddx + ddy * ddy;
-            if (d2 < 7200) {
-              ctx.strokeStyle = `rgba(125, 211, 252, ${(1 - d2 / 7200) * 0.22})`;
-              ctx.lineWidth = 1;
-              ctx.beginPath();
-              ctx.moveTo(p.x, p.y);
-              ctx.lineTo(q.x, q.y);
-              ctx.stroke();
-            }
-          }
-
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = "#7dd3fc";
-          ctx.fill();
-        }
-      }
-
-      /* ======================================================================
-         11. LAB 06 — KERNIQ INTERACTIVE SHELL
-         ====================================================================== */
-      const termOutput = document.getElementById("termOutput");
-      const termInput = document.getElementById("termInput");
-
-      const virtualFiles = {
-        "kerniqos.txt": "KerniqOS — Primary Venture (Active Development)\nAI-powered technology creation and launch ecosystem.\n• Current focus: Cross-platform developer desktop application with intelligent, device-aware environments.\n• Long-term vision: Gesture-based HCI and a proprietary Linux-based operating system.",
-        "the1.txt": "THE 1 — Live Product (https://the-1.app)\nAI-powered student workspace unifying AI tutoring, notes, homework, timetables, revision tools, quizzes, and presentations.\nBuilt across product architecture, UX, school pilot, and launches.",
-        "aarambh.txt": "Aarambh Gaze — Assistive Communication Project\nAccessibility-focused eye and head-tracking communication project designed for hands-free expression.",
-        "cci.txt": "College Chances India (CCI) — Education Platform\nAI-powered platform helping students discover universities and academic pathways without relying solely on expensive consultancies."
-      };
-
-      function writeTerm(html) {
-        termOutput.innerHTML += html + "\n";
-        termOutput.scrollTop = termOutput.scrollHeight;
-      }
-
-      function runCommand(raw) {
-        const input = raw.trim();
-        if (!input) return;
-        writeTerm(`<span class="t-accent">samar@kerniq:~$</span> <span class="t-cmd">${input.replace(/</g, "&lt;")}</span>`);
-
-        const parts = input.split(/\s+/);
-        const cmd = parts[0].toLowerCase();
-        const arg = parts.slice(1).join(" ").toLowerCase();
-
-        switch (cmd) {
-          case "help":
-            writeTerm(
-              `<span class="t-lav">Available commands:</span>\n` +
-              `  whoami            — Profile overview\n` +
-              `  ls                — List venture briefs\n` +
-              `  cat &lt;file&gt;        — Read kerniqos.txt, the1.txt, aarambh.txt, cci.txt\n` +
-              `  achievements      — Academic honours\n` +
-              `  leadership        — School leadership &amp; committees\n` +
-              `  theme dark|light  — Switch Liquid Glass appearance\n` +
-              `  neofetch          — System &amp; builder card\n` +
-              `  clear             — Clear terminal`
-            );
-            break;
-          case "whoami":
-            writeTerm("Samar Agshikar — Grade 8 student at Adani International School, Ahmedabad.\nDeveloper &amp; young technology entrepreneur · Bilingual (English &amp; German).");
-            break;
-          case "ls":
-            writeTerm(Object.keys(virtualFiles).join("   "));
-            break;
-          case "cat":
-            if (virtualFiles[arg]) writeTerm(virtualFiles[arg]);
-            else writeTerm(`<span class="t-err">cat: ${arg || "(missing file)"}: No such file. Try 'ls'.</span>`);
-            break;
-          case "achievements":
-            writeTerm(
-              "• SOF Mathematics Gold Medal of Excellence\n" +
-              "• ASSET Mathematics — Gold (98th percentile)\n" +
-              "• ASSET Science — Silver (93rd percentile)\n" +
-              "• Bilingual fluency in English and German"
-            );
-            break;
-          case "leadership":
-            writeTerm(
-              "• Student Council (2026–27)\n" +
-              "• Culture and Events Team (2026–27)\n" +
-              "• Round Square Student Committee (2026–27)"
-            );
-            break;
-          case "theme":
-            if (arg === "dark" || arg === "light") {
-              setAppearance(arg);
-              writeTerm(`Appearance switched to <span class="t-accent">${arg === "dark" ? "Midnight Glass" : "Frost Light"}</span>.`);
-            } else {
-              writeTerm(`<span class="t-err">Usage: theme dark | theme light</span>`);
-            }
-            break;
-          case "neofetch":
-            writeTerm(
-              `<span class="t-accent">   _____ ___    __  ___ ___    ____  </span>  <span class="t-cmd">samar@kerniq</span>\n` +
-              `<span class="t-accent">  / ___//   |  /  |/  //   |  / __ \\ </span>  ──────────────────────────\n` +
-              `<span class="t-accent">  \\__ \\/ /| | / /|_/ // /| | / /_/ / </span>  School: Adani Intl School\n` +
-              `<span class="t-accent"> ___/ / ___ |/ /  / // ___ |/ _, _/  </span>  Location: Ahmedabad, India\n` +
-              `<span class="t-accent">/____/_/  |_/_/  /_//_/  |_/_/ |_|   </span>  Ventures: THE 1, KerniqOS, Aarambh Gaze\n` +
-              `                                        Languages: English, German`
-            );
-            break;
-          case "clear":
-            termOutput.innerHTML = "";
-            break;
-          default:
-            writeTerm(`<span class="t-err">Command not found: ${cmd}. Type 'help' to see available commands.</span>`);
-        }
-      }
-
-      writeTerm(`<span class="t-accent">Kerniq Shell v2.0</span> — Type <span class="t-cmd">help</span> to explore projects, achievements, and leadership.`);
-
-      termInput.addEventListener("keydown", (e) => {
-        if (e.key === "Enter") {
-          runCommand(termInput.value);
-          termInput.value = "";
-        }
-      });
-      document.querySelectorAll(".term-chip").forEach((chip) => {
-        chip.addEventListener("click", () => runCommand(chip.dataset.cmd));
-      });
-
-      /* ======================================================================
-         12. UNIFIED RAF LOOP FOR VISIBLE CANVAS LABS
-         ====================================================================== */
-      function tick() {
-        requestAnimationFrame(tick);
-        if (!labInView) return;
-        if (activeLab === "aero") drawAero();
-        else if (activeLab === "os") drawOS();
-        else if (activeLab === "physics") drawPhysics();
-      }
-      tick();
     })();
   </script>
 </body>
